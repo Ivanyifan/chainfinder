@@ -1,0 +1,167 @@
+{
+  "queries": [
+    {
+      "query_id": "dev01",
+      "query_text": "gas turbines LM6000VELOX",
+      "focus_company": "GE Vernova",
+      "split": "dev"
+    },
+    {
+      "query_id": "dev02",
+      "query_text": "power transformers renewable energy park",
+      "focus_company": "Hitachi Energy India Limited",
+      "split": "dev"
+    },
+    {
+      "query_id": "dev03",
+      "query_text": "UPS low voltage switchgear prefabricated skids",
+      "focus_company": "Schneider Electric",
+      "split": "dev"
+    },
+    {
+      "query_id": "dev04",
+      "query_text": "data center cooling chillers supply capacity",
+      "focus_company": "Schneider Electric",
+      "split": "dev"
+    },
+    {
+      "query_id": "main01",
+      "query_text": "wind turbines SunZia renewable project",
+      "focus_company": "GE Vernova",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main02",
+      "query_text": "H class gas turbine coal conversion South Korea",
+      "focus_company": "GE Vernova",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main03",
+      "query_text": "wind farm turbines Romania",
+      "focus_company": "GE Vernova",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main04",
+      "query_text": "wind repower upgrade Taiwan",
+      "focus_company": "GE Vernova",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main05",
+      "query_text": "wind turbine order Germany",
+      "focus_company": "GE Vernova",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main06",
+      "query_text": "solar FLEXINVERTER project Turkey",
+      "focus_company": "GE Vernova",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main07",
+      "query_text": "HVDC offshore converter stations framework",
+      "focus_company": "Hitachi Energy",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main08",
+      "query_text": "Sweden power transformers shunt reactors",
+      "focus_company": "Hitachi Energy",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main09",
+      "query_text": "Europe small power transformers renewable projects",
+      "focus_company": "Hitachi Energy",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main10",
+      "query_text": "Zurich transformer delivery substation",
+      "focus_company": "Hitachi Energy",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main11",
+      "query_text": "SF6 free medium voltage switchgear framework",
+      "focus_company": "Schneider Electric",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main12",
+      "query_text": "prefabricated modular data center technology agreement",
+      "focus_company": "Schneider Electric",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "probe01",
+      "query_text": "lithium battery gigafactory smart manufacturing collaboration",
+      "focus_company": "Schneider Electric",
+      "split": "probe"
+    },
+    {
+      "query_id": "probe02",
+      "query_text": "completed delivery of all reserved data center equipment",
+      "focus_company": "Schneider Electric",
+      "split": "probe"
+    },
+    {
+      "query_id": "probe03",
+      "query_text": "equipment supplied to unnamed private customer",
+      "focus_company": "GE Vernova",
+      "split": "probe"
+    },
+    {
+      "query_id": "probe04",
+      "query_text": "retail grocery refrigeration purchasing contract",
+      "focus_company": "Hitachi Energy",
+      "split": "probe"
+    }
+  ],
+  "heldout_docs": [
+    "gev_crusoe_20250722",
+    "gev_enertrag_20250917",
+    "gev_greenvolt_gurbanesti_20251204",
+    "gev_greenvolt_ialomita_20251016",
+    "gev_kalyon_20240528",
+    "gev_kowepo_20240408",
+    "gev_lge_ku_20240411",
+    "gev_prokon_20250916",
+    "gev_rwe_texas_20250318",
+    "gev_sunzia_20240109",
+    "gev_taiba_qassim_20240624",
+    "gev_taiwan_power_20251119",
+    "gev_yangjiang_20230822",
+    "hitachi_acerez_20250501",
+    "hitachi_ewz_20240517",
+    "hitachi_rwe_20240322",
+    "hitachi_svenska_20240821",
+    "hitachi_tennet_hvdc_20230330",
+    "hitachi_tennet_transformers_20230926",
+    "schneider_prologium_20240515"
+  ],
+  "development_groups": [
+    "compass_datacenter_context",
+    "gev_cityutilities_20250328",
+    "gev_tva_20240506",
+    "gev_whyalla_20241120",
+    "hitachi_ntpc_20221019",
+    "hitachi_powergrid_20250626",
+    "schneider_digitalrealty_20251119",
+    "schneider_eon_20250804",
+    "schneider_switch_20251119"
+  ],
+  "source_sha256": {
+    "queries.candidate.json": "8b1d7dc4e57915c9c0d70f8181402263341f6dd3080b9ac2605f7c3ce1ca4af9",
+    "documents.json": "3265985b765c51a83ceb8eb118cc6fd479a3252087ae3c2284a2c86e51ec72e8",
+    "passages.json": "20bc24b6c8f00a7dd41defd67f6d616b81a49c56dfa8dcd5e3cd083e1f5e01d2",
+    "entities.json": "25992274298da6e0bfc7ecfb08a57900764f4fdc092f4d8ef6e4a0731015b25e",
+    "event_groups.candidate.json": "0876c8c1fcb5612925ba7cc644add5d56fb28478efbe67d62c3c3f3c41e7e419"
+  },
+  "primary": "16 previously prepared non-development queries on documents outside pilot event groups; average over silver-answerable queries; require both methods fully judged at cutoff. Report no-answer separately.",
+  "secondary": "all 20 queries on the complete 30-document collection",
+  "judging": "All 600 document-query pairs; same complete document for each of its 20 judgments. Anonymous question codes in shuffled order per document, no retrieval output or development categories. Invalid labels or non-verbatim evidence become unknown."
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "gev_cityutilities_20250328",
+    "title": "GE Vernova's aeroderivative technology to provide reliable power and help ensure grid stability with high efficiency in Missouri",
+    "url": "https://www.gevernova.com/news/press-releases/ge-vernova-aeroderivative-provide-reliable-power-help-ensure-grid",
+    "published_date": "2025-03-28",
+    "company": "GE Vernova",
+    "source_type": "official_announcement",
+    "expected_supplier": "GE Vernova",
+    "expected_customer": "Springfield City Utilities",
+    "relation_note": "City Utilities ordered three LM6000VELOX aeroderivative gas-turbine packages for expansion of its McCartney station in Missouri. The announcement describes an order, with operation expected in 2027.",
+    "verified": true
+  },
+  {
+    "id": "siemens_xcel_20251001",
+    "title": "Siemens Energy to supply ten gas turbines to Xcel Energy as electric demand increases in Texas and New Mexico",
+    "url": "https://www.siemens-energy.com/us/en/home/press-releases/Siemens-Energy-to-supply-ten-gas-turbines-to-Xcel-Energy.html",
+    "published_date": "2025-10-01",
+    "company": "Siemens Energy",
+    "source_type": "official_announcement",
+    "expected_supplier": "Siemens Energy",
+    "expected_customer": "Xcel Energy",
+    "relation_note": "Xcel purchased ten gas turbines and associated generation equipment for the Tolk and Gaines County power projects. Deliveries were scheduled to start in 2026.",
+    "verified": true
+  },
+  {
+    "id": "hitachi_ntpc_20221019",
+    "title": "Hitachi Energy to supply power transformers for India's largest renewable energy park",
+    "url": "https://www.hitachienergy.com/us/en/news-and-events/press-releases/2022/10/hitachi-energy-to-supply-power-transformers-for-india-s-largest-renewable-energy-park",
+    "published_date": "2022-10-19",
+    "company": "Hitachi Energy India Limited",
+    "source_type": "official_announcement",
+    "expected_supplier": "Hitachi Energy India Limited",
+    "expected_customer": "NTPC Renewable Energy Limited",
+    "relation_note": "NTPC REL awarded Hitachi Energy India a contract for ten 315 MVA transformers for a planned 4.75 GW Gujarat renewable-energy park. NTPC REL is identified separately from its parent NTPC Ltd.",
+    "verified": true
+  },
+  {
+    "id": "hitachi_powergrid_20250626",
+    "title": "Hitachi Energy India to deliver 765 kV transformers to Power Grid Corporation of India Limited to advance country's grid expansion",
+    "url": "https://www.hitachienergy.com/us/en/news-and-events/press-releases/2025/06/hitachi-energy-india-to-deliver-765-kv-transformers-to-power-grid-corporation-of-india-limited-to-advance-country-s-grid-expansion",
+    "published_date": "2025-06-26",
+    "company": "Hitachi Energy India Limited",
+    "source_type": "official_announcement",
+    "expected_supplier": "Hitachi Energy India Limited",
+    "expected_customer": "Power Grid Corporation of India Limited",
+    "relation_note": "POWERGRID ordered thirty 765 kV, 500 MVA single-phase transformers from Hitachi Energy India. Manufacture was planned at its Maneja factory in Gujarat.",
+    "verified": true
+  },
+  {
+    "id": "eaton_snopud_20250918",
+    "title": "Eaton selected to help Snohomish County Public Utility District achieve 25% reduction in outage impact and strengthen wildfire protection",
+    "url": "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2025/eaton-selected-to-help-snohomish-county-public-utility-district.html",
+    "published_date": "2025-09-18",
+    "company": "Eaton",
+    "source_type": "official_announcement",
+    "expected_supplier": "Eaton",
+    "expected_customer": "Snohomish County Public Utility District",
+    "relation_note": "Eaton received a grid-modernization project from Snohomish PUD and is supplying control and automatic circuit-recloser technology, including Nova NX-STS reclosers, for the SnoSMART program.",
+    "verified": true
+  },
+  {
+    "id": "eaton_nycreates_20250114",
+    "title": "Eaton wins contract to help power semiconductor research at NY CREATES' new facility in New York",
+    "url": "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2025/eaton-wins-contract-to-help-power-semiconductor-research.html",
+    "published_date": "2025-01-14",
+    "company": "Eaton",
+    "source_type": "official_announcement",
+    "expected_supplier": "Eaton",
+    "expected_customer": "NY CREATES",
+    "relation_note": "Eaton announced a roughly USD 20 million contract supporting NY CREATES' NanoFab Reflection facility. Deliverables include low- and medium-voltage switchgear and Brightlayer power-monitoring software. Other chip companies named as campus partners are not treated as direct Eaton customers.",
+    "verified": true
+  },
+  {
+    "id": "schneider_digitalrealty_20251119",
+    "title": "Schneider Electric and Digital Realty Announce $373M Supply Capacity Agreement to Meet Rising Data Center Demand",
+    "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-and-digital-realty-announce-373m-supply-capacity-agreement-to-meet-rising-data-center-demand-691d192005c0c16f5902ca3c/",
+    "published_date": "2025-11-19",
+    "company": "Schneider Electric",
+    "source_type": "official_announcement",
+    "expected_supplier": "Schneider Electric",
+    "expected_customer": "Digital Realty",
+    "relation_note": "Digital Realty signed a USD 373 million capacity agreement with Schneider Electric covering UPS equipment, low-voltage switchgear, and prefabricated skids. Capacity reservation is distinguished from completed delivery.",
+    "verified": true
+  },
+  {
+    "id": "schneider_switch_20251119",
+    "title": "Schneider Electric and Switch Expand Partnership with $1.9 Billion Supply Capacity Agreement to Power AI Factories",
+    "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-and-switch-expand-partnership-with-1-9-billion-supply-capacity-agreement-to-power-ai-factories-691d16cc3a880bee320a9cc6",
+    "published_date": "2025-11-19",
+    "company": "Schneider Electric",
+    "source_type": "official_announcement",
+    "expected_supplier": "Schneider Electric",
+    "expected_customer": "Switch",
+    "relation_note": "Schneider Electric and Switch announced a two-phase USD 1.9 billion capacity agreement for prefabricated power modules and Uniflair chillers, with three years of chiller service. This is an announced supply agreement rather than evidence of completed delivery.",
+    "verified": true
+  }
+]

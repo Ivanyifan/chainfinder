@@ -1,0 +1,522 @@
+[
+  {
+    "name": "GE Vernova",
+    "name_or_alias_mentions": {
+      "GE Vernova": [
+        "gev_cityutilities_20250328",
+        "gev_crusoe_20250722",
+        "gev_enertrag_20250917",
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_kalyon_20240528",
+        "gev_kowepo_20240408",
+        "gev_lge_ku_20240411",
+        "gev_prokon_20250916",
+        "gev_rwe_texas_20250318",
+        "gev_sunzia_20240109",
+        "gev_taiba_qassim_20240624",
+        "gev_taiwan_power_20251119",
+        "gev_tva_20240506",
+        "gev_whyalla_20241120",
+        "gev_yangjiang_20230822"
+      ],
+      "GE Vernova Inc.": [
+        "gev_cityutilities_20250328",
+        "gev_crusoe_20250722",
+        "gev_enertrag_20250917",
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_kalyon_20240528",
+        "gev_prokon_20250916",
+        "gev_rwe_texas_20250318",
+        "gev_taiwan_power_20251119",
+        "gev_tva_20240506",
+        "gev_whyalla_20241120"
+      ],
+      "GE Vernova Inc": [
+        "gev_cityutilities_20250328",
+        "gev_crusoe_20250722",
+        "gev_enertrag_20250917",
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_kalyon_20240528",
+        "gev_prokon_20250916",
+        "gev_rwe_texas_20250318",
+        "gev_taiwan_power_20251119",
+        "gev_tva_20240506",
+        "gev_whyalla_20241120"
+      ],
+      "GEV": [
+        "gev_cityutilities_20250328",
+        "gev_crusoe_20250722",
+        "gev_enertrag_20250917",
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_kalyon_20240528",
+        "gev_kowepo_20240408",
+        "gev_lge_ku_20240411",
+        "gev_prokon_20250916",
+        "gev_rwe_texas_20250318",
+        "gev_taiba_qassim_20240624",
+        "gev_taiwan_power_20251119",
+        "gev_tva_20240506",
+        "gev_whyalla_20241120"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Siemens Energy",
+    "name_or_alias_mentions": {},
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Hitachi Energy",
+    "name_or_alias_mentions": {
+      "Hitachi Energy": [
+        "hitachi_acerez_20250501",
+        "hitachi_ewz_20240517",
+        "hitachi_ntpc_20221019",
+        "hitachi_powergrid_20250626",
+        "hitachi_rwe_20240322",
+        "hitachi_svenska_20240821",
+        "hitachi_tennet_hvdc_20230330",
+        "hitachi_tennet_transformers_20230926"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Hitachi Energy India Limited",
+    "name_or_alias_mentions": {
+      "Hitachi Energy India Limited": [
+        "hitachi_ntpc_20221019",
+        "hitachi_powergrid_20250626"
+      ],
+      "Hitachi Energy India": [
+        "hitachi_ntpc_20221019",
+        "hitachi_powergrid_20250626"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Eaton",
+    "name_or_alias_mentions": {},
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Schneider Electric",
+    "name_or_alias_mentions": {
+      "Schneider Electric": [
+        "schneider_compass_20231109",
+        "schneider_compass_pod_20250909",
+        "schneider_digitalrealty_20251119",
+        "schneider_eon_20250804",
+        "schneider_prologium_20240515",
+        "schneider_switch_20251119"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Hubbell",
+    "name_or_alias_mentions": {},
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Springfield City Utilities",
+    "name_or_alias_mentions": {
+      "Springfield City Utilities": [
+        "gev_cityutilities_20250328"
+      ],
+      "City Utilities": [
+        "gev_cityutilities_20250328"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Xcel Energy",
+    "name_or_alias_mentions": {},
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "NTPC Renewable Energy Limited",
+    "name_or_alias_mentions": {
+      "NTPC Renewable Energy Limited": [
+        "hitachi_ntpc_20221019"
+      ],
+      "NTPC REL": [
+        "hitachi_ntpc_20221019"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "NTPC Limited",
+    "name_or_alias_mentions": {
+      "NTPC LTD": [
+        "hitachi_ntpc_20221019"
+      ],
+      "NTPC Ltd.": [
+        "hitachi_ntpc_20221019"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Power Grid Corporation of India Limited",
+    "name_or_alias_mentions": {
+      "Power Grid Corporation of India Limited": [
+        "hitachi_powergrid_20250626"
+      ],
+      "POWERGRID": [
+        "hitachi_powergrid_20250626"
+      ],
+      "Power Grid Corporation of India": [
+        "hitachi_powergrid_20250626"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Snohomish County Public Utility District",
+    "name_or_alias_mentions": {},
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "NY CREATES",
+    "name_or_alias_mentions": {},
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Digital Realty",
+    "name_or_alias_mentions": {
+      "Digital Realty": [
+        "schneider_digitalrealty_20251119"
+      ],
+      "DLR": [
+        "schneider_digitalrealty_20251119"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Switch",
+    "name_or_alias_mentions": {
+      "Switch": [
+        "gev_kowepo_20240408",
+        "schneider_switch_20251119"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Crusoe",
+    "name_or_alias_mentions": {
+      "Crusoe": [
+        "gev_crusoe_20250722"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Pattern Energy",
+    "name_or_alias_mentions": {
+      "Pattern Energy": [
+        "gev_sunzia_20240109"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Korea Western Power",
+    "name_or_alias_mentions": {
+      "Korea Western Power": [
+        "gev_kowepo_20240408"
+      ],
+      "KOWEPO": [
+        "gev_kowepo_20240408"
+      ],
+      "Korea Western Power Co.,Ltd": [
+        "gev_kowepo_20240408"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Korea Electric Power Corporation",
+    "name_or_alias_mentions": {
+      "Korea Electric Power Corporation": [
+        "gev_kowepo_20240408"
+      ],
+      "KEPCO": [
+        "gev_kowepo_20240408"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "RWE",
+    "name_or_alias_mentions": {
+      "RWE": [
+        "gev_rwe_texas_20250318",
+        "hitachi_rwe_20240322"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Tennessee Valley Authority",
+    "name_or_alias_mentions": {
+      "Tennessee Valley Authority": [
+        "gev_tva_20240506"
+      ],
+      "TVA": [
+        "gev_tva_20240506"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Royal Golden Eagle",
+    "name_or_alias_mentions": {
+      "Royal Golden Eagle": [
+        "gev_yangjiang_20230822"
+      ],
+      "RGE": [
+        "gev_yangjiang_20230822"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "East Asia Power (Yangjiang) Co., Ltd.",
+    "name_or_alias_mentions": {
+      "East Asia Power (Yangjiang) Co., Ltd.": [
+        "gev_yangjiang_20230822"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Beijing Energy International Holding Co., Ltd.",
+    "name_or_alias_mentions": {
+      "Beijing Energy International Holding Co., Ltd.": [
+        "gev_yangjiang_20230822"
+      ],
+      "BJEI": [
+        "gev_yangjiang_20230822"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Greenvolt",
+    "name_or_alias_mentions": {
+      "Greenvolt": [
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_greenvolt_ialomita_20251016"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Taiwan Power Company",
+    "name_or_alias_mentions": {
+      "Taiwan Power Company": [
+        "gev_taiwan_power_20251119"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Enertrag",
+    "name_or_alias_mentions": {
+      "Enertrag": [
+        "gev_enertrag_20250917"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Prokon",
+    "name_or_alias_mentions": {
+      "Prokon": [
+        "gev_enertrag_20250917",
+        "gev_prokon_20250916"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "SEPCOIII Electric Power Construction Co., Ltd.",
+    "name_or_alias_mentions": {
+      "SEPCOIII Electric Power Construction Co., Ltd.": [
+        "gev_taiba_qassim_20240624"
+      ],
+      "SEPCOIII": [
+        "gev_taiba_qassim_20240624"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Kalyon PV",
+    "name_or_alias_mentions": {
+      "Kalyon PV": [
+        "gev_kalyon_20240528"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Kalyon Enerji",
+    "name_or_alias_mentions": {
+      "Kalyon Enerji": [
+        "gev_kalyon_20240528"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Louisville Gas and Electric Company",
+    "name_or_alias_mentions": {
+      "Louisville Gas and Electric Company": [
+        "gev_lge_ku_20240411"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Kentucky Utilities Company",
+    "name_or_alias_mentions": {
+      "Kentucky Utilities Company": [
+        "gev_lge_ku_20240411"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Kiewit",
+    "name_or_alias_mentions": {
+      "Kiewit": [
+        "gev_lge_ku_20240411"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Svenska kraftnät",
+    "name_or_alias_mentions": {
+      "Svenska kraftnät": [
+        "hitachi_svenska_20240821"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "ewz",
+    "name_or_alias_mentions": {
+      "ewz": [
+        "hitachi_ewz_20240517"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "ACEREZ",
+    "name_or_alias_mentions": {
+      "ACEREZ": [
+        "hitachi_acerez_20250501"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "ACCIONA",
+    "name_or_alias_mentions": {
+      "ACCIONA": [
+        "hitachi_acerez_20250501"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "COBRA",
+    "name_or_alias_mentions": {
+      "COBRA": [
+        "hitachi_acerez_20250501"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Endeavour Energy",
+    "name_or_alias_mentions": {
+      "Endeavour Energy": [
+        "hitachi_acerez_20250501"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "TenneT",
+    "name_or_alias_mentions": {
+      "TenneT": [
+        "hitachi_rwe_20240322",
+        "hitachi_tennet_hvdc_20230330",
+        "hitachi_tennet_transformers_20230926"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Petrofac",
+    "name_or_alias_mentions": {
+      "Petrofac": [
+        "hitachi_tennet_hvdc_20230330",
+        "hitachi_tennet_transformers_20230926"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "E.ON",
+    "name_or_alias_mentions": {
+      "E.ON": [
+        "schneider_eon_20250804"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "Compass Datacenters",
+    "name_or_alias_mentions": {
+      "Compass Datacenters": [
+        "schneider_compass_20231109",
+        "schneider_compass_pod_20250909"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "ProLogium",
+    "name_or_alias_mentions": {
+      "ProLogium": [
+        "schneider_prologium_20240515"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  },
+  {
+    "name": "ATCO Australia",
+    "name_or_alias_mentions": {
+      "ATCO Australia": [
+        "gev_whyalla_20241120"
+      ]
+    },
+    "purpose": "Entity vocabulary only; not a supplier/customer label or relevance judgment"
+  }
+]

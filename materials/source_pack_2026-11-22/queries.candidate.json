@@ -1,0 +1,126 @@
+{
+  "status": "prepared_candidates_not_evaluated",
+  "note": "Probe queries are not labeled no-answer; do not supply an expected supplier/customer or relevant doc ID to models. Freeze before final experiments.",
+  "queries": [
+    {
+      "query_id": "dev01",
+      "query_text": "gas turbines LM6000VELOX",
+      "focus_company": "GE Vernova",
+      "split": "dev"
+    },
+    {
+      "query_id": "dev02",
+      "query_text": "power transformers renewable energy park",
+      "focus_company": "Hitachi Energy India Limited",
+      "split": "dev"
+    },
+    {
+      "query_id": "dev03",
+      "query_text": "UPS low voltage switchgear prefabricated skids",
+      "focus_company": "Schneider Electric",
+      "split": "dev"
+    },
+    {
+      "query_id": "dev04",
+      "query_text": "data center cooling chillers supply capacity",
+      "focus_company": "Schneider Electric",
+      "split": "dev"
+    },
+    {
+      "query_id": "main01",
+      "query_text": "wind turbines SunZia renewable project",
+      "focus_company": "GE Vernova",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main02",
+      "query_text": "H class gas turbine coal conversion South Korea",
+      "focus_company": "GE Vernova",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main03",
+      "query_text": "wind farm turbines Romania",
+      "focus_company": "GE Vernova",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main04",
+      "query_text": "wind repower upgrade Taiwan",
+      "focus_company": "GE Vernova",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main05",
+      "query_text": "wind turbine order Germany",
+      "focus_company": "GE Vernova",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main06",
+      "query_text": "solar FLEXINVERTER project Turkey",
+      "focus_company": "GE Vernova",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main07",
+      "query_text": "HVDC offshore converter stations framework",
+      "focus_company": "Hitachi Energy",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main08",
+      "query_text": "Sweden power transformers shunt reactors",
+      "focus_company": "Hitachi Energy",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main09",
+      "query_text": "Europe small power transformers renewable projects",
+      "focus_company": "Hitachi Energy",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main10",
+      "query_text": "Zurich transformer delivery substation",
+      "focus_company": "Hitachi Energy",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main11",
+      "query_text": "SF6 free medium voltage switchgear framework",
+      "focus_company": "Schneider Electric",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "main12",
+      "query_text": "prefabricated modular data center technology agreement",
+      "focus_company": "Schneider Electric",
+      "split": "heldout_main"
+    },
+    {
+      "query_id": "probe01",
+      "query_text": "lithium battery gigafactory smart manufacturing collaboration",
+      "focus_company": "Schneider Electric",
+      "split": "probe"
+    },
+    {
+      "query_id": "probe02",
+      "query_text": "completed delivery of all reserved data center equipment",
+      "focus_company": "Schneider Electric",
+      "split": "probe"
+    },
+    {
+      "query_id": "probe03",
+      "query_text": "equipment supplied to unnamed private customer",
+      "focus_company": "GE Vernova",
+      "split": "probe"
+    },
+    {
+      "query_id": "probe04",
+      "query_text": "retail grocery refrigeration purchasing contract",
+      "focus_company": "Hitachi Energy",
+      "split": "probe"
+    }
+  ]
+}

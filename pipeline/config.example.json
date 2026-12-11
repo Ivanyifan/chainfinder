@@ -1,0 +1,38 @@
+{
+  "pipeline_version": "1.0",
+  "annotation_mode": "llm_only",
+  "corpus_path": "data/corpus.json",
+  "entities_path": "data/entities.json",
+  "runs_dir": "pipeline/runs",
+  "run_id": "pilot-001",
+  "chunking": {"max_words": 180, "overlap_words": 25},
+  "retrieval": {
+    "methods": ["bm25", "tfidf"],
+    "top_k": 5,
+    "pooling": "union_for_development_pilot",
+    "seeds": [
+      {"id": "power_transformers", "query": "power transformers renewable energy NTPC POWERGRID", "company": "Hitachi Energy India Limited"},
+      {"id": "gas_turbines", "query": "gas turbines LM6000VELOX order Springfield City Utilities", "company": "GE Vernova"},
+      {"id": "data_center_power", "query": "UPS low voltage switchgear prefabricated skids", "company": "Schneider Electric"},
+      {"id": "data_center_cooling", "query": "Uniflair chillers prefabricated power modules Switch", "company": "Schneider Electric"},
+      {"id": "grid_modernization", "query": "grid modernization circuit reclosers", "company": "Eaton"}
+    ]
+  },
+  "extraction": {"unit": "retrieved_passages", "max_characters": 40000, "temperature": 0},
+  "verification": {"blind_to_extractor_rationale": true, "require_exact_evidence": true},
+  "models": {
+    "extractor": {"provider": null, "model": null},
+    "verifier": {"provider": null, "model": null},
+    "relevance_judge": {"provider": null, "model": null}
+  },
+  "execution": {"network_enabled": false, "max_model_calls": 100, "max_retries": 2},
+  "evaluation": {
+    "target_queries": 20,
+    "pool_top_documents_per_method": 10,
+    "random_documents_per_query": 2,
+    "shuffle_seed": 410,
+    "label_source": "llm_silver",
+    "primary_methods": ["bm25", "tfidf"],
+    "unjudged_policy": "exclude_query_from_primary_metric_if_top_k_unjudged"
+  }
+}

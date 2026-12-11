@@ -1,0 +1,46 @@
+{
+  "description": "Eight developer-authored diagnostic queries, one per entry in source_manifest.json. Query terms and known relevant source IDs come from source titles and relationship notes. These are not blind annotations, exhaustive relevance judgments, or an independent test set. Every query currently has one known relevant source, so its maximum fixed-denominator Precision@5 is 0.20; other sources may also be relevant but remain unjudged.",
+  "provenance": "developer_seed_labels_not_independent_test",
+  "queries": [
+    {
+      "id": "seed_01_gevernova_cityutilities",
+      "query": "GE Vernova Springfield City Utilities LM6000VELOX gas turbines",
+      "relevant_doc_ids": ["gev_cityutilities_20250328"]
+    },
+    {
+      "id": "seed_02_siemens_xcel",
+      "query": "Siemens Energy Xcel Energy Tolk Gaines County gas turbines",
+      "relevant_doc_ids": ["siemens_xcel_20251001"]
+    },
+    {
+      "id": "seed_03_hitachi_ntpc",
+      "query": "Hitachi Energy NTPC renewable energy park power transformers Gujarat",
+      "relevant_doc_ids": ["hitachi_ntpc_20221019"]
+    },
+    {
+      "id": "seed_04_hitachi_powergrid",
+      "query": "Hitachi Energy Power Grid Corporation India 765 kV transformers",
+      "relevant_doc_ids": ["hitachi_powergrid_20250626"]
+    },
+    {
+      "id": "seed_05_eaton_snopud",
+      "query": "Eaton Snohomish PUD grid modernization circuit reclosers wildfire protection",
+      "relevant_doc_ids": ["eaton_snopud_20250918"]
+    },
+    {
+      "id": "seed_06_eaton_nycreates",
+      "query": "Eaton NY CREATES NanoFab Reflection switchgear power monitoring",
+      "relevant_doc_ids": ["eaton_nycreates_20250114"]
+    },
+    {
+      "id": "seed_07_schneider_digitalrealty",
+      "query": "Schneider Electric Digital Realty supply capacity UPS low voltage switchgear",
+      "relevant_doc_ids": ["schneider_digitalrealty_20251119"]
+    },
+    {
+      "id": "seed_08_schneider_switch",
+      "query": "Schneider Electric Switch prefabricated power modules Uniflair chillers",
+      "relevant_doc_ids": ["schneider_switch_20251119"]
+    }
+  ]
+}

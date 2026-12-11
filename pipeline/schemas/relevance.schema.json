@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ChainFinder blind relevance output",
+  "description": "Inner machine-generated silver relevance label; query and document only, without retrieval ranks or known labels.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["label", "evidence_quote", "reason"],
+  "properties": {
+    "label": {"type": "string", "enum": ["relevant", "not_relevant", "uncertain"]},
+    "evidence_quote": {"type": "string", "maxLength": 4000, "description": "Exact contiguous substring of the document text; driver must validate membership. Empty allowed for non-relevant or uncertain decisions."},
+    "reason": {"type": "string", "minLength": 1, "maxLength": 600, "pattern": "\\S", "description": "Short evidence-based relevance justification, not chain-of-thought."}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"label": {"const": "relevant"}}, "required": ["label"]},
+      "then": {"properties": {"evidence_quote": {"minLength": 1, "pattern": "\\S"}}}
+    }
+  ]
+}

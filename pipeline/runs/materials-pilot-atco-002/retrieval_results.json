@@ -1,0 +1,794 @@
+[
+  {
+    "company": "GE Vernova",
+    "method": "bm25",
+    "query": "gas turbines LM6000VELOX",
+    "query_id": "dev01",
+    "results": [
+      {
+        "char_end": 3270,
+        "char_start": 2065,
+        "doc_id": "gev_cityutilities_20250328",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:12.336571+00:00",
+          "company": "GE Vernova",
+          "published_date": "2025-03-28",
+          "source_type": "official_announcement",
+          "title": "GE Vernova’s aeroderivative technology to provide reliable power and help ensure grid stability with high efficiency in Missouri",
+          "url": "https://www.gevernova.com/news/press-releases/ge-vernova-aeroderivative-provide-reliable-power-help-ensure-grid"
+        },
+        "method": "bm25",
+        "passage_id": "gev_cityutilities_20250328:p0002",
+        "query_id": "dev01",
+        "rank": 1,
+        "score": 6.25265894565177
+      },
+      {
+        "char_end": 1159,
+        "char_start": 0,
+        "doc_id": "gev_whyalla_20241120",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:16.715332+00:00",
+          "company": "GE Vernova",
+          "published_date": "2024-11-20",
+          "source_type": "official_announcement",
+          "title": "GE Vernova announces its first 100 percent hydrogen-fueled aeroderivative gas turbine solution",
+          "url": "https://www.gevernova.com/news/press-releases/ge-vernova-announces-first-100-percent-hydrogen-aeroderivative-gas-whyalla"
+        },
+        "method": "bm25",
+        "passage_id": "gev_whyalla_20241120:p0000",
+        "query_id": "dev01",
+        "rank": 2,
+        "score": 6.24822705383059
+      },
+      {
+        "char_end": 1248,
+        "char_start": 0,
+        "doc_id": "gev_cityutilities_20250328",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:12.336571+00:00",
+          "company": "GE Vernova",
+          "published_date": "2025-03-28",
+          "source_type": "official_announcement",
+          "title": "GE Vernova’s aeroderivative technology to provide reliable power and help ensure grid stability with high efficiency in Missouri",
+          "url": "https://www.gevernova.com/news/press-releases/ge-vernova-aeroderivative-provide-reliable-power-help-ensure-grid"
+        },
+        "method": "bm25",
+        "passage_id": "gev_cityutilities_20250328:p0000",
+        "query_id": "dev01",
+        "rank": 3,
+        "score": 6.08975429533943
+      },
+      {
+        "char_end": 1148,
+        "char_start": 0,
+        "doc_id": "gev_tva_20240506",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:16.314043+00:00",
+          "company": "GE Vernova",
+          "published_date": "2024-05-06",
+          "source_type": "official_announcement",
+          "title": "GE Vernova inks milestone aeroderivative order to help enhance the stability of the energy grid in the Tennessee region",
+          "url": "https://www.gevernova.com/news/press-releases/ge-vernova-inks-milestone-aeroderivative-order-help-enhance-stability-energy-grid-tennessee-region"
+        },
+        "method": "bm25",
+        "passage_id": "gev_tva_20240506:p0000",
+        "query_id": "dev01",
+        "rank": 4,
+        "score": 6.007232559483045
+      },
+      {
+        "char_end": 2218,
+        "char_start": 1011,
+        "doc_id": "gev_whyalla_20241120",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:16.715332+00:00",
+          "company": "GE Vernova",
+          "published_date": "2024-11-20",
+          "source_type": "official_announcement",
+          "title": "GE Vernova announces its first 100 percent hydrogen-fueled aeroderivative gas turbine solution",
+          "url": "https://www.gevernova.com/news/press-releases/ge-vernova-announces-first-100-percent-hydrogen-aeroderivative-gas-whyalla"
+        },
+        "method": "bm25",
+        "passage_id": "gev_whyalla_20241120:p0001",
+        "query_id": "dev01",
+        "rank": 5,
+        "score": 5.73203894716988
+      }
+    ],
+    "top_k": 5
+  },
+  {
+    "company": "GE Vernova",
+    "method": "tfidf",
+    "query": "gas turbines LM6000VELOX",
+    "query_id": "dev01",
+    "results": [
+      {
+        "char_end": 1159,
+        "char_start": 0,
+        "doc_id": "gev_whyalla_20241120",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:16.715332+00:00",
+          "company": "GE Vernova",
+          "published_date": "2024-11-20",
+          "source_type": "official_announcement",
+          "title": "GE Vernova announces its first 100 percent hydrogen-fueled aeroderivative gas turbine solution",
+          "url": "https://www.gevernova.com/news/press-releases/ge-vernova-announces-first-100-percent-hydrogen-aeroderivative-gas-whyalla"
+        },
+        "method": "tfidf",
+        "passage_id": "gev_whyalla_20241120:p0000",
+        "query_id": "dev01",
+        "rank": 1,
+        "score": 0.20358253302787777
+      },
+      {
+        "char_end": 3270,
+        "char_start": 2065,
+        "doc_id": "gev_cityutilities_20250328",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:12.336571+00:00",
+          "company": "GE Vernova",
+          "published_date": "2025-03-28",
+          "source_type": "official_announcement",
+          "title": "GE Vernova’s aeroderivative technology to provide reliable power and help ensure grid stability with high efficiency in Missouri",
+          "url": "https://www.gevernova.com/news/press-releases/ge-vernova-aeroderivative-provide-reliable-power-help-ensure-grid"
+        },
+        "method": "tfidf",
+        "passage_id": "gev_cityutilities_20250328:p0002",
+        "query_id": "dev01",
+        "rank": 2,
+        "score": 0.17967737645451087
+      },
+      {
+        "char_end": 2218,
+        "char_start": 1011,
+        "doc_id": "gev_whyalla_20241120",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:16.715332+00:00",
+          "company": "GE Vernova",
+          "published_date": "2024-11-20",
+          "source_type": "official_announcement",
+          "title": "GE Vernova announces its first 100 percent hydrogen-fueled aeroderivative gas turbine solution",
+          "url": "https://www.gevernova.com/news/press-releases/ge-vernova-announces-first-100-percent-hydrogen-aeroderivative-gas-whyalla"
+        },
+        "method": "tfidf",
+        "passage_id": "gev_whyalla_20241120:p0001",
+        "query_id": "dev01",
+        "rank": 3,
+        "score": 0.1779538692370726
+      },
+      {
+        "char_end": 1248,
+        "char_start": 0,
+        "doc_id": "gev_cityutilities_20250328",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:12.336571+00:00",
+          "company": "GE Vernova",
+          "published_date": "2025-03-28",
+          "source_type": "official_announcement",
+          "title": "GE Vernova’s aeroderivative technology to provide reliable power and help ensure grid stability with high efficiency in Missouri",
+          "url": "https://www.gevernova.com/news/press-releases/ge-vernova-aeroderivative-provide-reliable-power-help-ensure-grid"
+        },
+        "method": "tfidf",
+        "passage_id": "gev_cityutilities_20250328:p0000",
+        "query_id": "dev01",
+        "rank": 4,
+        "score": 0.177545038064194
+      },
+      {
+        "char_end": 1148,
+        "char_start": 0,
+        "doc_id": "gev_tva_20240506",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:16.314043+00:00",
+          "company": "GE Vernova",
+          "published_date": "2024-05-06",
+          "source_type": "official_announcement",
+          "title": "GE Vernova inks milestone aeroderivative order to help enhance the stability of the energy grid in the Tennessee region",
+          "url": "https://www.gevernova.com/news/press-releases/ge-vernova-inks-milestone-aeroderivative-order-help-enhance-stability-energy-grid-tennessee-region"
+        },
+        "method": "tfidf",
+        "passage_id": "gev_tva_20240506:p0000",
+        "query_id": "dev01",
+        "rank": 5,
+        "score": 0.1754596759214352
+      }
+    ],
+    "top_k": 5
+  },
+  {
+    "company": "Hitachi Energy India Limited",
+    "method": "bm25",
+    "query": "power transformers renewable energy park",
+    "query_id": "dev02",
+    "results": [
+      {
+        "char_end": 1151,
+        "char_start": 0,
+        "doc_id": "hitachi_ntpc_20221019",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:15.402294+00:00",
+          "company": "Hitachi Energy India Limited",
+          "published_date": "2022-10-19",
+          "source_type": "official_announcement",
+          "title": "Hitachi Energy to supply power transformers for India’s largest renewable energy park",
+          "url": "https://www.hitachienergy.com/us/en/news-and-events/press-releases/2022/10/hitachi-energy-to-supply-power-transformers-for-india-s-largest-renewable-energy-park"
+        },
+        "method": "bm25",
+        "passage_id": "hitachi_ntpc_20221019:p0000",
+        "query_id": "dev02",
+        "rank": 1,
+        "score": 13.057733429882799
+      },
+      {
+        "char_end": 2152,
+        "char_start": 1009,
+        "doc_id": "hitachi_ntpc_20221019",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:15.402294+00:00",
+          "company": "Hitachi Energy India Limited",
+          "published_date": "2022-10-19",
+          "source_type": "official_announcement",
+          "title": "Hitachi Energy to supply power transformers for India’s largest renewable energy park",
+          "url": "https://www.hitachienergy.com/us/en/news-and-events/press-releases/2022/10/hitachi-energy-to-supply-power-transformers-for-india-s-largest-renewable-energy-park"
+        },
+        "method": "bm25",
+        "passage_id": "hitachi_ntpc_20221019:p0001",
+        "query_id": "dev02",
+        "rank": 2,
+        "score": 6.054022893493283
+      },
+      {
+        "char_end": 3080,
+        "char_start": 1997,
+        "doc_id": "hitachi_ntpc_20221019",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:15.402294+00:00",
+          "company": "Hitachi Energy India Limited",
+          "published_date": "2022-10-19",
+          "source_type": "official_announcement",
+          "title": "Hitachi Energy to supply power transformers for India’s largest renewable energy park",
+          "url": "https://www.hitachienergy.com/us/en/news-and-events/press-releases/2022/10/hitachi-energy-to-supply-power-transformers-for-india-s-largest-renewable-energy-park"
+        },
+        "method": "bm25",
+        "passage_id": "hitachi_ntpc_20221019:p0002",
+        "query_id": "dev02",
+        "rank": 3,
+        "score": 5.453586064604127
+      },
+      {
+        "char_end": 1208,
+        "char_start": 0,
+        "doc_id": "hitachi_powergrid_20250626",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:14.711151+00:00",
+          "company": "Hitachi Energy India Limited",
+          "published_date": "2025-06-26",
+          "source_type": "official_announcement",
+          "title": "Hitachi Energy India to deliver 765 kV transformers to Power Grid Corporation of India Limited to advance country’s grid expansion",
+          "url": "https://www.hitachienergy.com/us/en/news-and-events/press-releases/2025/06/hitachi-energy-india-to-deliver-765-kv-transformers-to-power-grid-corporation-of-india-limited-to-advance-country-s-grid-expansion"
+        },
+        "method": "bm25",
+        "passage_id": "hitachi_powergrid_20250626:p0000",
+        "query_id": "dev02",
+        "rank": 4,
+        "score": 5.22645135756155
+      },
+      {
+        "char_end": 2291,
+        "char_start": 1018,
+        "doc_id": "hitachi_powergrid_20250626",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:14.711151+00:00",
+          "company": "Hitachi Energy India Limited",
+          "published_date": "2025-06-26",
+          "source_type": "official_announcement",
+          "title": "Hitachi Energy India to deliver 765 kV transformers to Power Grid Corporation of India Limited to advance country’s grid expansion",
+          "url": "https://www.hitachienergy.com/us/en/news-and-events/press-releases/2025/06/hitachi-energy-india-to-deliver-765-kv-transformers-to-power-grid-corporation-of-india-limited-to-advance-country-s-grid-expansion"
+        },
+        "method": "bm25",
+        "passage_id": "hitachi_powergrid_20250626:p0001",
+        "query_id": "dev02",
+        "rank": 5,
+        "score": 3.9029585963091407
+      }
+    ],
+    "top_k": 5
+  },
+  {
+    "company": "Hitachi Energy India Limited",
+    "method": "tfidf",
+    "query": "power transformers renewable energy park",
+    "query_id": "dev02",
+    "results": [
+      {
+        "char_end": 1151,
+        "char_start": 0,
+        "doc_id": "hitachi_ntpc_20221019",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:15.402294+00:00",
+          "company": "Hitachi Energy India Limited",
+          "published_date": "2022-10-19",
+          "source_type": "official_announcement",
+          "title": "Hitachi Energy to supply power transformers for India’s largest renewable energy park",
+          "url": "https://www.hitachienergy.com/us/en/news-and-events/press-releases/2022/10/hitachi-energy-to-supply-power-transformers-for-india-s-largest-renewable-energy-park"
+        },
+        "method": "tfidf",
+        "passage_id": "hitachi_ntpc_20221019:p0000",
+        "query_id": "dev02",
+        "rank": 1,
+        "score": 0.34085641728751837
+      },
+      {
+        "char_end": 2152,
+        "char_start": 1009,
+        "doc_id": "hitachi_ntpc_20221019",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:15.402294+00:00",
+          "company": "Hitachi Energy India Limited",
+          "published_date": "2022-10-19",
+          "source_type": "official_announcement",
+          "title": "Hitachi Energy to supply power transformers for India’s largest renewable energy park",
+          "url": "https://www.hitachienergy.com/us/en/news-and-events/press-releases/2022/10/hitachi-energy-to-supply-power-transformers-for-india-s-largest-renewable-energy-park"
+        },
+        "method": "tfidf",
+        "passage_id": "hitachi_ntpc_20221019:p0001",
+        "query_id": "dev02",
+        "rank": 2,
+        "score": 0.15423835518119694
+      },
+      {
+        "char_end": 3080,
+        "char_start": 1997,
+        "doc_id": "hitachi_ntpc_20221019",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:15.402294+00:00",
+          "company": "Hitachi Energy India Limited",
+          "published_date": "2022-10-19",
+          "source_type": "official_announcement",
+          "title": "Hitachi Energy to supply power transformers for India’s largest renewable energy park",
+          "url": "https://www.hitachienergy.com/us/en/news-and-events/press-releases/2022/10/hitachi-energy-to-supply-power-transformers-for-india-s-largest-renewable-energy-park"
+        },
+        "method": "tfidf",
+        "passage_id": "hitachi_ntpc_20221019:p0002",
+        "query_id": "dev02",
+        "rank": 3,
+        "score": 0.1331773241994755
+      },
+      {
+        "char_end": 1208,
+        "char_start": 0,
+        "doc_id": "hitachi_powergrid_20250626",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:14.711151+00:00",
+          "company": "Hitachi Energy India Limited",
+          "published_date": "2025-06-26",
+          "source_type": "official_announcement",
+          "title": "Hitachi Energy India to deliver 765 kV transformers to Power Grid Corporation of India Limited to advance country’s grid expansion",
+          "url": "https://www.hitachienergy.com/us/en/news-and-events/press-releases/2025/06/hitachi-energy-india-to-deliver-765-kv-transformers-to-power-grid-corporation-of-india-limited-to-advance-country-s-grid-expansion"
+        },
+        "method": "tfidf",
+        "passage_id": "hitachi_powergrid_20250626:p0000",
+        "query_id": "dev02",
+        "rank": 4,
+        "score": 0.11984412950882599
+      },
+      {
+        "char_end": 2291,
+        "char_start": 1018,
+        "doc_id": "hitachi_powergrid_20250626",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:14.711151+00:00",
+          "company": "Hitachi Energy India Limited",
+          "published_date": "2025-06-26",
+          "source_type": "official_announcement",
+          "title": "Hitachi Energy India to deliver 765 kV transformers to Power Grid Corporation of India Limited to advance country’s grid expansion",
+          "url": "https://www.hitachienergy.com/us/en/news-and-events/press-releases/2025/06/hitachi-energy-india-to-deliver-765-kv-transformers-to-power-grid-corporation-of-india-limited-to-advance-country-s-grid-expansion"
+        },
+        "method": "tfidf",
+        "passage_id": "hitachi_powergrid_20250626:p0001",
+        "query_id": "dev02",
+        "rank": 5,
+        "score": 0.09651552241863408
+      }
+    ],
+    "top_k": 5
+  },
+  {
+    "company": "Schneider Electric",
+    "method": "bm25",
+    "query": "UPS low voltage switchgear prefabricated skids",
+    "query_id": "dev03",
+    "results": [
+      {
+        "char_end": 1311,
+        "char_start": 0,
+        "doc_id": "schneider_digitalrealty_20251119",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:14.559190+00:00",
+          "company": "Schneider Electric",
+          "published_date": "2025-11-19",
+          "source_type": "official_announcement",
+          "title": "Schneider Electric and Digital Realty Announce $373M Supply Capacity Agreement to Meet Rising Data Center Demand",
+          "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-and-digital-realty-announce-373m-supply-capacity-agreement-to-meet-rising-data-center-demand-691d192005c0c16f5902ca3c/"
+        },
+        "method": "bm25",
+        "passage_id": "schneider_digitalrealty_20251119:p0000",
+        "query_id": "dev03",
+        "rank": 1,
+        "score": 14.186327540225857
+      },
+      {
+        "char_end": 4235,
+        "char_start": 3459,
+        "doc_id": "schneider_compass_pod_20250909",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:29.955766+00:00",
+          "company": "Schneider Electric",
+          "published_date": "2025-09-09",
+          "source_type": "official_announcement",
+          "title": "Compass Datacenters and Schneider Electric Announce Prefabricated White Space Module to Accelerate Data Center Delivery Timelines",
+          "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/Compass-Datacenters-and-Schneider-Electric-Announce-Prefabricated-White-Space-Module-to-Accelerate-Data-Center-Delivery-Timelines-68af2d56cbd7ebbcda05501d/"
+        },
+        "method": "bm25",
+        "passage_id": "schneider_compass_pod_20250909:p0003",
+        "query_id": "dev03",
+        "rank": 2,
+        "score": 7.465443027697017
+      },
+      {
+        "char_end": 1343,
+        "char_start": 0,
+        "doc_id": "schneider_eon_20250804",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:28.167029+00:00",
+          "company": "Schneider Electric",
+          "published_date": "2025-08-04",
+          "source_type": "official_announcement",
+          "title": "Schneider Electric and E.ON Sign Long-Term Agreement to Accelerate the Energy Transition with SF₆-Free Medium Voltage Switchgear",
+          "url": "https://www.se.com/ie/en/about-us/newsroom/news/press-releases/schneider-electric-and-e-on-sign-long-term-agreement-to-accelerate-the-energy-transition-with-sf%E2%82%86-free-medium-voltage-switchgear-68906dbe971d5d4cad0c0d08/"
+        },
+        "method": "bm25",
+        "passage_id": "schneider_eon_20250804:p0000",
+        "query_id": "dev03",
+        "rank": 3,
+        "score": 7.376627042684131
+      },
+      {
+        "char_end": 4580,
+        "char_start": 3398,
+        "doc_id": "schneider_eon_20250804",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:28.167029+00:00",
+          "company": "Schneider Electric",
+          "published_date": "2025-08-04",
+          "source_type": "official_announcement",
+          "title": "Schneider Electric and E.ON Sign Long-Term Agreement to Accelerate the Energy Transition with SF₆-Free Medium Voltage Switchgear",
+          "url": "https://www.se.com/ie/en/about-us/newsroom/news/press-releases/schneider-electric-and-e-on-sign-long-term-agreement-to-accelerate-the-energy-transition-with-sf%E2%82%86-free-medium-voltage-switchgear-68906dbe971d5d4cad0c0d08/"
+        },
+        "method": "bm25",
+        "passage_id": "schneider_eon_20250804:p0003",
+        "query_id": "dev03",
+        "rank": 4,
+        "score": 6.254317201794698
+      },
+      {
+        "char_end": 1369,
+        "char_start": 0,
+        "doc_id": "schneider_compass_pod_20250909",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:29.955766+00:00",
+          "company": "Schneider Electric",
+          "published_date": "2025-09-09",
+          "source_type": "official_announcement",
+          "title": "Compass Datacenters and Schneider Electric Announce Prefabricated White Space Module to Accelerate Data Center Delivery Timelines",
+          "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/Compass-Datacenters-and-Schneider-Electric-Announce-Prefabricated-White-Space-Module-to-Accelerate-Data-Center-Delivery-Timelines-68af2d56cbd7ebbcda05501d/"
+        },
+        "method": "bm25",
+        "passage_id": "schneider_compass_pod_20250909:p0000",
+        "query_id": "dev03",
+        "rank": 5,
+        "score": 4.859553425955974
+      }
+    ],
+    "top_k": 5
+  },
+  {
+    "company": "Schneider Electric",
+    "method": "tfidf",
+    "query": "UPS low voltage switchgear prefabricated skids",
+    "query_id": "dev03",
+    "results": [
+      {
+        "char_end": 1311,
+        "char_start": 0,
+        "doc_id": "schneider_digitalrealty_20251119",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:14.559190+00:00",
+          "company": "Schneider Electric",
+          "published_date": "2025-11-19",
+          "source_type": "official_announcement",
+          "title": "Schneider Electric and Digital Realty Announce $373M Supply Capacity Agreement to Meet Rising Data Center Demand",
+          "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-and-digital-realty-announce-373m-supply-capacity-agreement-to-meet-rising-data-center-demand-691d192005c0c16f5902ca3c/"
+        },
+        "method": "tfidf",
+        "passage_id": "schneider_digitalrealty_20251119:p0000",
+        "query_id": "dev03",
+        "rank": 1,
+        "score": 0.1860303902953647
+      },
+      {
+        "char_end": 1343,
+        "char_start": 0,
+        "doc_id": "schneider_eon_20250804",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:28.167029+00:00",
+          "company": "Schneider Electric",
+          "published_date": "2025-08-04",
+          "source_type": "official_announcement",
+          "title": "Schneider Electric and E.ON Sign Long-Term Agreement to Accelerate the Energy Transition with SF₆-Free Medium Voltage Switchgear",
+          "url": "https://www.se.com/ie/en/about-us/newsroom/news/press-releases/schneider-electric-and-e-on-sign-long-term-agreement-to-accelerate-the-energy-transition-with-sf%E2%82%86-free-medium-voltage-switchgear-68906dbe971d5d4cad0c0d08/"
+        },
+        "method": "tfidf",
+        "passage_id": "schneider_eon_20250804:p0000",
+        "query_id": "dev03",
+        "rank": 2,
+        "score": 0.1052281299282819
+      },
+      {
+        "char_end": 4235,
+        "char_start": 3459,
+        "doc_id": "schneider_compass_pod_20250909",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:29.955766+00:00",
+          "company": "Schneider Electric",
+          "published_date": "2025-09-09",
+          "source_type": "official_announcement",
+          "title": "Compass Datacenters and Schneider Electric Announce Prefabricated White Space Module to Accelerate Data Center Delivery Timelines",
+          "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/Compass-Datacenters-and-Schneider-Electric-Announce-Prefabricated-White-Space-Module-to-Accelerate-Data-Center-Delivery-Timelines-68af2d56cbd7ebbcda05501d/"
+        },
+        "method": "tfidf",
+        "passage_id": "schneider_compass_pod_20250909:p0003",
+        "query_id": "dev03",
+        "rank": 3,
+        "score": 0.09458831735425108
+      },
+      {
+        "char_end": 4580,
+        "char_start": 3398,
+        "doc_id": "schneider_eon_20250804",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:28.167029+00:00",
+          "company": "Schneider Electric",
+          "published_date": "2025-08-04",
+          "source_type": "official_announcement",
+          "title": "Schneider Electric and E.ON Sign Long-Term Agreement to Accelerate the Energy Transition with SF₆-Free Medium Voltage Switchgear",
+          "url": "https://www.se.com/ie/en/about-us/newsroom/news/press-releases/schneider-electric-and-e-on-sign-long-term-agreement-to-accelerate-the-energy-transition-with-sf%E2%82%86-free-medium-voltage-switchgear-68906dbe971d5d4cad0c0d08/"
+        },
+        "method": "tfidf",
+        "passage_id": "schneider_eon_20250804:p0003",
+        "query_id": "dev03",
+        "rank": 4,
+        "score": 0.08208808392239383
+      },
+      {
+        "char_end": 1369,
+        "char_start": 0,
+        "doc_id": "schneider_compass_pod_20250909",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:29.955766+00:00",
+          "company": "Schneider Electric",
+          "published_date": "2025-09-09",
+          "source_type": "official_announcement",
+          "title": "Compass Datacenters and Schneider Electric Announce Prefabricated White Space Module to Accelerate Data Center Delivery Timelines",
+          "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/Compass-Datacenters-and-Schneider-Electric-Announce-Prefabricated-White-Space-Module-to-Accelerate-Data-Center-Delivery-Timelines-68af2d56cbd7ebbcda05501d/"
+        },
+        "method": "tfidf",
+        "passage_id": "schneider_compass_pod_20250909:p0000",
+        "query_id": "dev03",
+        "rank": 5,
+        "score": 0.06580364115841217
+      }
+    ],
+    "top_k": 5
+  },
+  {
+    "company": "Schneider Electric",
+    "method": "bm25",
+    "query": "data center cooling chillers supply capacity",
+    "query_id": "dev04",
+    "results": [
+      {
+        "char_end": 1274,
+        "char_start": 0,
+        "doc_id": "schneider_switch_20251119",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:17.125963+00:00",
+          "company": "Schneider Electric",
+          "published_date": "2025-11-19",
+          "source_type": "official_announcement",
+          "title": "Schneider Electric and Switch Expand Partnership with $1.9 Billion Supply Capacity Agreement to Power AI Factories",
+          "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-and-switch-expand-partnership-with-1-9-billion-supply-capacity-agreement-to-power-ai-factories-691d16cc3a880bee320a9cc6"
+        },
+        "method": "bm25",
+        "passage_id": "schneider_switch_20251119:p0000",
+        "query_id": "dev04",
+        "rank": 1,
+        "score": 16.59023893127197
+      },
+      {
+        "char_end": 2396,
+        "char_start": 1106,
+        "doc_id": "schneider_switch_20251119",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:17.125963+00:00",
+          "company": "Schneider Electric",
+          "published_date": "2025-11-19",
+          "source_type": "official_announcement",
+          "title": "Schneider Electric and Switch Expand Partnership with $1.9 Billion Supply Capacity Agreement to Power AI Factories",
+          "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-and-switch-expand-partnership-with-1-9-billion-supply-capacity-agreement-to-power-ai-factories-691d16cc3a880bee320a9cc6"
+        },
+        "method": "bm25",
+        "passage_id": "schneider_switch_20251119:p0001",
+        "query_id": "dev04",
+        "rank": 2,
+        "score": 15.793795438953078
+      },
+      {
+        "char_end": 3502,
+        "char_start": 2223,
+        "doc_id": "schneider_switch_20251119",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:17.125963+00:00",
+          "company": "Schneider Electric",
+          "published_date": "2025-11-19",
+          "source_type": "official_announcement",
+          "title": "Schneider Electric and Switch Expand Partnership with $1.9 Billion Supply Capacity Agreement to Power AI Factories",
+          "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-and-switch-expand-partnership-with-1-9-billion-supply-capacity-agreement-to-power-ai-factories-691d16cc3a880bee320a9cc6"
+        },
+        "method": "bm25",
+        "passage_id": "schneider_switch_20251119:p0002",
+        "query_id": "dev04",
+        "rank": 3,
+        "score": 13.488880233842323
+      },
+      {
+        "char_end": 1369,
+        "char_start": 0,
+        "doc_id": "schneider_compass_pod_20250909",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:29.955766+00:00",
+          "company": "Schneider Electric",
+          "published_date": "2025-09-09",
+          "source_type": "official_announcement",
+          "title": "Compass Datacenters and Schneider Electric Announce Prefabricated White Space Module to Accelerate Data Center Delivery Timelines",
+          "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/Compass-Datacenters-and-Schneider-Electric-Announce-Prefabricated-White-Space-Module-to-Accelerate-Data-Center-Delivery-Timelines-68af2d56cbd7ebbcda05501d/"
+        },
+        "method": "bm25",
+        "passage_id": "schneider_compass_pod_20250909:p0000",
+        "query_id": "dev04",
+        "rank": 4,
+        "score": 10.348262155173988
+      },
+      {
+        "char_end": 2459,
+        "char_start": 1193,
+        "doc_id": "schneider_compass_pod_20250909",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:29.955766+00:00",
+          "company": "Schneider Electric",
+          "published_date": "2025-09-09",
+          "source_type": "official_announcement",
+          "title": "Compass Datacenters and Schneider Electric Announce Prefabricated White Space Module to Accelerate Data Center Delivery Timelines",
+          "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/Compass-Datacenters-and-Schneider-Electric-Announce-Prefabricated-White-Space-Module-to-Accelerate-Data-Center-Delivery-Timelines-68af2d56cbd7ebbcda05501d/"
+        },
+        "method": "bm25",
+        "passage_id": "schneider_compass_pod_20250909:p0001",
+        "query_id": "dev04",
+        "rank": 5,
+        "score": 9.814405228326459
+      }
+    ],
+    "top_k": 5
+  },
+  {
+    "company": "Schneider Electric",
+    "method": "tfidf",
+    "query": "data center cooling chillers supply capacity",
+    "query_id": "dev04",
+    "results": [
+      {
+        "char_end": 1274,
+        "char_start": 0,
+        "doc_id": "schneider_switch_20251119",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:17.125963+00:00",
+          "company": "Schneider Electric",
+          "published_date": "2025-11-19",
+          "source_type": "official_announcement",
+          "title": "Schneider Electric and Switch Expand Partnership with $1.9 Billion Supply Capacity Agreement to Power AI Factories",
+          "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-and-switch-expand-partnership-with-1-9-billion-supply-capacity-agreement-to-power-ai-factories-691d16cc3a880bee320a9cc6"
+        },
+        "method": "tfidf",
+        "passage_id": "schneider_switch_20251119:p0000",
+        "query_id": "dev04",
+        "rank": 1,
+        "score": 0.2984157066279921
+      },
+      {
+        "char_end": 2396,
+        "char_start": 1106,
+        "doc_id": "schneider_switch_20251119",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:17.125963+00:00",
+          "company": "Schneider Electric",
+          "published_date": "2025-11-19",
+          "source_type": "official_announcement",
+          "title": "Schneider Electric and Switch Expand Partnership with $1.9 Billion Supply Capacity Agreement to Power AI Factories",
+          "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-and-switch-expand-partnership-with-1-9-billion-supply-capacity-agreement-to-power-ai-factories-691d16cc3a880bee320a9cc6"
+        },
+        "method": "tfidf",
+        "passage_id": "schneider_switch_20251119:p0001",
+        "query_id": "dev04",
+        "rank": 2,
+        "score": 0.2765804786855485
+      },
+      {
+        "char_end": 3502,
+        "char_start": 2223,
+        "doc_id": "schneider_switch_20251119",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:17.125963+00:00",
+          "company": "Schneider Electric",
+          "published_date": "2025-11-19",
+          "source_type": "official_announcement",
+          "title": "Schneider Electric and Switch Expand Partnership with $1.9 Billion Supply Capacity Agreement to Power AI Factories",
+          "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-and-switch-expand-partnership-with-1-9-billion-supply-capacity-agreement-to-power-ai-factories-691d16cc3a880bee320a9cc6"
+        },
+        "method": "tfidf",
+        "passage_id": "schneider_switch_20251119:p0002",
+        "query_id": "dev04",
+        "rank": 3,
+        "score": 0.24900347360384673
+      },
+      {
+        "char_end": 1369,
+        "char_start": 0,
+        "doc_id": "schneider_compass_pod_20250909",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:29.955766+00:00",
+          "company": "Schneider Electric",
+          "published_date": "2025-09-09",
+          "source_type": "official_announcement",
+          "title": "Compass Datacenters and Schneider Electric Announce Prefabricated White Space Module to Accelerate Data Center Delivery Timelines",
+          "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/Compass-Datacenters-and-Schneider-Electric-Announce-Prefabricated-White-Space-Module-to-Accelerate-Data-Center-Delivery-Timelines-68af2d56cbd7ebbcda05501d/"
+        },
+        "method": "tfidf",
+        "passage_id": "schneider_compass_pod_20250909:p0000",
+        "query_id": "dev04",
+        "rank": 4,
+        "score": 0.16281735156494792
+      },
+      {
+        "char_end": 1282,
+        "char_start": 0,
+        "doc_id": "schneider_compass_20231109",
+        "metadata": {
+          "accessed_at": "2026-11-22T22:31:27.175575+00:00",
+          "company": "Schneider Electric",
+          "published_date": "2023-11-09",
+          "source_type": "official_announcement",
+          "title": "Schneider Electric and Compass Datacenters Expand Partnership with $3 Billion Multi-Year Data Center Technology Agreement",
+          "url": "https://www.se.com/ww/en/about-us/newsroom/news/press-releases/schneider-electric-and-compass-datacenters-expand-partnership-with-3-billion-multi-year-data-center-technology-agreement-654b5f241ed6be922f0f0563/"
+        },
+        "method": "tfidf",
+        "passage_id": "schneider_compass_20231109:p0000",
+        "query_id": "dev04",
+        "rank": 5,
+        "score": 0.1535946320480869
+      }
+    ],
+    "top_k": 5
+  }
+]

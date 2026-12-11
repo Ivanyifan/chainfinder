@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ChainFinder extraction output",
+  "description": "Inner model output only; the driver manages job_id/model_id/output. Candidate machine annotations are not human gold.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["relations"],
+  "properties": {
+    "relations": {
+      "type": "array",
+      "maxItems": 50,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["supplier", "customer", "relation_type", "event_status", "product", "evidence_quote"],
+        "properties": {
+          "supplier": {"type": "string", "minLength": 1, "maxLength": 300, "pattern": "\\S"},
+          "customer": {"type": "string", "minLength": 1, "maxLength": 300, "pattern": "\\S"},
+          "relation_type": {"type": "string", "const": "supply"},
+          "event_status": {"type": "string", "enum": ["announced_order", "supply_agreement", "completed_delivery", "ongoing_supply", "proposed", "uncertain"]},
+          "product": {"type": "string", "maxLength": 1000},
+          "evidence_quote": {"type": "string", "minLength": 1, "maxLength": 4000, "pattern": "\\S", "description": "Exact contiguous substring of supplied document text; driver must validate substring membership."}
+        }
+      }
+    }
+  }
+}

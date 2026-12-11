@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ChainFinder verification output",
+  "description": "Inner machine-verifier output only. A supported verdict requires exact source evidence and affirmative direction/status checks.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["verdict", "direction_correct", "event_status_supported", "evidence_quote", "reason"],
+  "properties": {
+    "verdict": {"type": "string", "enum": ["supported", "contradicted", "uncertain"]},
+    "direction_correct": {"type": "boolean"},
+    "event_status_supported": {"type": "boolean"},
+    "evidence_quote": {"type": "string", "maxLength": 4000, "description": "An exact contiguous source-text substring, or empty when evidence is unavailable. Substring membership requires driver validation."},
+    "reason": {"type": "string", "minLength": 1, "maxLength": 600, "pattern": "\\S", "description": "Brief evidence justification, not chain-of-thought."}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"verdict": {"const": "supported"}}, "required": ["verdict"]},
+      "then": {
+        "properties": {
+          "direction_correct": {"const": true},
+          "event_status_supported": {"const": true},
+          "evidence_quote": {"minLength": 1, "pattern": "\\S"}
+        }
+      }
+    }
+  ]
+}

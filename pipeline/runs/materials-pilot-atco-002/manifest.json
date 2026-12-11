@@ -1,0 +1,119 @@
+{
+  "annotation_mode": "llm_only",
+  "artifacts": {
+    "buyer_review.json": "3fa8314192fe5a7b4cf1a817f4b329e1869a18d3cabbfe53b11df91bc353e619",
+    "config.json": "a896ab583621b75cadf8656442cd4c0099e2e2bc26fd526c5eb3e48fcb7cb8ac",
+    "documents.json": "3265985b765c51a83ceb8eb118cc6fd479a3252087ae3c2284a2c86e51ec72e8",
+    "entities.json": "25992274298da6e0bfc7ecfb08a57900764f4fdc092f4d8ef6e4a0731015b25e",
+    "extract_jobs.jsonl": "2bf411f4f62359757b1da614be9b32cacd4972e2c51d865845d67d6a7380e6c8",
+    "extraction_responses.jsonl": "d4f3bb80812ee8c79ebb794a1c782516d0f91e40b42e0473dd22003f26fb9677",
+    "extractions.json": "1a99c2b9c94696635cc1cad47f72c42c6d322bba608c65947ed672344b813e1f",
+    "machine_relations.json": "b9f4f47312926599a5deeeb8fc29f2a60026964bc6e412f405be1c3a5244a4d2",
+    "passages.json": "20bc24b6c8f00a7dd41defd67f6d616b81a49c56dfa8dcd5e3cd083e1f5e01d2",
+    "prompts/extract.md": "e8b933407d63f3cc33ce1a8d0c8d58e0580b58718816c58462b46ec7a5d6794c",
+    "prompts/verify.md": "e895e1f1366b992f9959e7fd5003c3fa4d802ed972048f6233c1ffdc4fb0484d",
+    "quarantine.json": "807374470909b8cb5db81a7c063299fe1fc0f2fd9173d4715137c64145b09a7a",
+    "retrieval_results.json": "ad8bcb3a5762c5b743d8382b6a408d9364cf854f84e651e4ca90addb097022cd",
+    "schemas/extraction.schema.json": "a90141488e30c51fd0c8d30108420eac0cad69ad5955a92589a59601f264bef3",
+    "schemas/verification.schema.json": "9e8fc322a94abffb2d91fd423ca0cea96b6459ebf5f08908b815ff162b1c646e",
+    "verification_responses.jsonl": "5e19e45e8450138bb987a6e2eaeed6e7f3ed7daa0b51a31460ef055b8f2806ef",
+    "verify_jobs.jsonl": "e4eba40cb1dbf9c46ebd818dcb249cbf4b24fdcfafd21b99c033bd2f22a61250"
+  },
+  "config_sha256": "00c7f9cc4e0fd1fa018ab724003b9daa56468c654168359858e6866a0335275b",
+  "counts": {
+    "documents": 30,
+    "extract_jobs": 10,
+    "extraction_candidates": 10,
+    "machine_relations": 9,
+    "passages": 123,
+    "quarantined": 1,
+    "retrieval_searches": 8,
+    "retrieval_seeds": 4,
+    "retrieved_passages": 20,
+    "verify_jobs": 10
+  },
+  "created_at": "2026-12-11T00:11:03.956767+00:00",
+  "execution": {
+    "mode": "offline_prepare_and_import",
+    "network_enabled": false
+  },
+  "extraction_response_origin": {
+    "note": "Imported previously generated outputs. Source passages unchanged; ATCO Australia added to the entity catalogue before import.",
+    "run_ids": [
+      "materials-pilot-001",
+      "openai-hitachi-smoke"
+    ]
+  },
+  "label_source": "llm",
+  "model_configuration_status": "pending",
+  "models": {
+    "extractor": {
+      "model": null,
+      "provider": null
+    },
+    "relevance_judge": {
+      "model": null,
+      "provider": null
+    },
+    "verifier": {
+      "model": null,
+      "provider": null
+    }
+  },
+  "pipeline_mode": "retrieval_first",
+  "pipeline_version": "1.0",
+  "prompt_hashes": {
+    "extract_prompt": "e8b933407d63f3cc33ce1a8d0c8d58e0580b58718816c58462b46ec7a5d6794c",
+    "verify_prompt": "e895e1f1366b992f9959e7fd5003c3fa4d802ed972048f6233c1ffdc4fb0484d"
+  },
+  "run_id": "materials-pilot-atco-002",
+  "simulation": false,
+  "source_hashes": {
+    "corpus": {
+      "path": "materials\\source_pack_2026-11-22\\corpus.prepared.json",
+      "sha256": "a8cba2d561245ce288a9bbc9886e4d39eb673d49eebcae7121143da145b6d6e5"
+    },
+    "entities": {
+      "path": "materials\\source_pack_2026-11-22\\entities.prepared.json",
+      "sha256": "2cc4d77b71d188d72fb7bd137b753861af6efdd72ae09d3099495a04ee47fbd6"
+    },
+    "extract_prompt": {
+      "path": "pipeline\\prompts\\extract.md",
+      "sha256": "e8b933407d63f3cc33ce1a8d0c8d58e0580b58718816c58462b46ec7a5d6794c"
+    },
+    "extract_schema": {
+      "path": "pipeline\\schemas\\extraction.schema.json",
+      "sha256": "a90141488e30c51fd0c8d30108420eac0cad69ad5955a92589a59601f264bef3"
+    },
+    "verify_prompt": {
+      "path": "pipeline\\prompts\\verify.md",
+      "sha256": "e895e1f1366b992f9959e7fd5003c3fa4d802ed972048f6233c1ffdc4fb0484d"
+    },
+    "verify_schema": {
+      "path": "pipeline\\schemas\\verification.schema.json",
+      "sha256": "9e8fc322a94abffb2d91fd423ca0cea96b6459ebf5f08908b815ff162b1c646e"
+    }
+  },
+  "stages": {
+    "extraction": {
+      "imported_at": "2026-12-11T00:11:04.064688+00:00",
+      "model_ids": [
+        "openai/gpt-4.1-mini-2025-04-14"
+      ],
+      "responses_sha256": "d4f3bb80812ee8c79ebb794a1c782516d0f91e40b42e0473dd22003f26fb9677",
+      "status": "complete"
+    },
+    "prepare": {
+      "status": "complete"
+    },
+    "verification": {
+      "imported_at": "2026-12-11T00:11:30.649360+00:00",
+      "model_ids": [
+        "openai/gpt-4.1-2025-04-14"
+      ],
+      "responses_sha256": "5e19e45e8450138bb987a6e2eaeed6e7f3ed7daa0b51a31460ef055b8f2806ef",
+      "status": "complete"
+    }
+  },
+  "status": "complete"
+}

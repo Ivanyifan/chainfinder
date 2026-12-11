@@ -1,0 +1,1646 @@
+{
+  "label_source": "llm_silver",
+  "validation_issues": [],
+  "splits": {
+    "full": {
+      "documents": 30,
+      "queries": 20,
+      "relevant": 16,
+      "nonrelevant": 573,
+      "unknown": 11,
+      "judgment_coverage": 0.9816666666666667,
+      "answer_counts": {
+        "answerable": 13,
+        "unknown": 5,
+        "no_answer": 2
+      },
+      "no_answer_with_hits": {
+        "bm25": 2,
+        "tfidf": 2
+      },
+      "metrics": {
+        "p_at_5": {
+          "paired_queries": [
+            "dev02",
+            "main01",
+            "main02",
+            "main03",
+            "main04",
+            "main05",
+            "main06",
+            "main10",
+            "main11",
+            "probe01"
+          ],
+          "means": {
+            "bm25": 0.24000000000000002,
+            "tfidf": 0.24000000000000002
+          }
+        },
+        "mrr_at_10": {
+          "paired_queries": [
+            "dev02",
+            "main01",
+            "main02",
+            "main03",
+            "main04",
+            "main05",
+            "main06",
+            "main10",
+            "main11",
+            "probe01"
+          ],
+          "means": {
+            "bm25": 1.0,
+            "tfidf": 1.0
+          }
+        }
+      },
+      "per_query": [
+        {
+          "query_id": "dev01",
+          "query_text": "gas turbines LM6000VELOX",
+          "focus_company": "GE Vernova",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "gev_tva_20240506",
+            "gev_cityutilities_20250328"
+          ],
+          "unknown_docs": [
+            "gev_whyalla_20241120"
+          ],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 2
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": null,
+              "mrr_at_10": null,
+              "p_at_5_eligible": false,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "unknown_judgment_in_top_5",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [
+                "gev_whyalla_20241120"
+              ],
+              "mrr_at_10_unknown_doc_ids": [
+                "gev_whyalla_20241120"
+              ],
+              "returned_count": 10
+            },
+            "tfidf": {
+              "p_at_5": null,
+              "mrr_at_10": null,
+              "p_at_5_eligible": false,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "unknown_judgment_in_top_5",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [
+                "gev_whyalla_20241120"
+              ],
+              "mrr_at_10_unknown_doc_ids": [
+                "gev_whyalla_20241120"
+              ],
+              "returned_count": 10
+            }
+          }
+        },
+        {
+          "query_id": "dev02",
+          "query_text": "power transformers renewable energy park",
+          "focus_company": "Hitachi Energy India Limited",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "hitachi_ntpc_20221019"
+          ],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 2
+            },
+            "tfidf": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 2
+            }
+          }
+        },
+        {
+          "query_id": "dev03",
+          "query_text": "UPS low voltage switchgear prefabricated skids",
+          "focus_company": "Schneider Electric",
+          "answer_status": "unknown",
+          "relevant_docs": [],
+          "unknown_docs": [
+            "schneider_digitalrealty_20251119"
+          ],
+          "first_relevant_rank": {
+            "bm25": null,
+            "tfidf": null
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": null,
+              "mrr_at_10": null,
+              "p_at_5_eligible": false,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "unknown_judgment_in_top_5",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [
+                "schneider_digitalrealty_20251119"
+              ],
+              "mrr_at_10_unknown_doc_ids": [
+                "schneider_digitalrealty_20251119"
+              ],
+              "returned_count": 5
+            },
+            "tfidf": {
+              "p_at_5": null,
+              "mrr_at_10": null,
+              "p_at_5_eligible": false,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "unknown_judgment_in_top_5",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [
+                "schneider_digitalrealty_20251119"
+              ],
+              "mrr_at_10_unknown_doc_ids": [
+                "schneider_digitalrealty_20251119"
+              ],
+              "returned_count": 5
+            }
+          }
+        },
+        {
+          "query_id": "dev04",
+          "query_text": "data center cooling chillers supply capacity",
+          "focus_company": "Schneider Electric",
+          "answer_status": "unknown",
+          "relevant_docs": [],
+          "unknown_docs": [
+            "schneider_switch_20251119"
+          ],
+          "first_relevant_rank": {
+            "bm25": null,
+            "tfidf": null
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": null,
+              "mrr_at_10": null,
+              "p_at_5_eligible": false,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "unknown_judgment_in_top_5",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [
+                "schneider_switch_20251119"
+              ],
+              "mrr_at_10_unknown_doc_ids": [
+                "schneider_switch_20251119"
+              ],
+              "returned_count": 6
+            },
+            "tfidf": {
+              "p_at_5": null,
+              "mrr_at_10": null,
+              "p_at_5_eligible": false,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "unknown_judgment_in_top_5",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [
+                "schneider_switch_20251119"
+              ],
+              "mrr_at_10_unknown_doc_ids": [
+                "schneider_switch_20251119"
+              ],
+              "returned_count": 6
+            }
+          }
+        },
+        {
+          "query_id": "main01",
+          "query_text": "wind turbines SunZia renewable project",
+          "focus_company": "GE Vernova",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "gev_sunzia_20240109"
+          ],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            },
+            "tfidf": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            }
+          }
+        },
+        {
+          "query_id": "main02",
+          "query_text": "H class gas turbine coal conversion South Korea",
+          "focus_company": "GE Vernova",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "gev_kowepo_20240408"
+          ],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            },
+            "tfidf": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            }
+          }
+        },
+        {
+          "query_id": "main03",
+          "query_text": "wind farm turbines Romania",
+          "focus_company": "GE Vernova",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "gev_greenvolt_gurbanesti_20251204",
+            "gev_greenvolt_ialomita_20251016"
+          ],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.4,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            },
+            "tfidf": {
+              "p_at_5": 0.4,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            }
+          }
+        },
+        {
+          "query_id": "main04",
+          "query_text": "wind repower upgrade Taiwan",
+          "focus_company": "GE Vernova",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "gev_taiwan_power_20251119"
+          ],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            },
+            "tfidf": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            }
+          }
+        },
+        {
+          "query_id": "main05",
+          "query_text": "wind turbine order Germany",
+          "focus_company": "GE Vernova",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "gev_prokon_20250916",
+            "gev_enertrag_20250917"
+          ],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.4,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            },
+            "tfidf": {
+              "p_at_5": 0.4,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            }
+          }
+        },
+        {
+          "query_id": "main06",
+          "query_text": "solar FLEXINVERTER project Turkey",
+          "focus_company": "GE Vernova",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "gev_kalyon_20240528"
+          ],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            },
+            "tfidf": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            }
+          }
+        },
+        {
+          "query_id": "main07",
+          "query_text": "HVDC offshore converter stations framework",
+          "focus_company": "Hitachi Energy",
+          "answer_status": "unknown",
+          "relevant_docs": [],
+          "unknown_docs": [
+            "hitachi_tennet_hvdc_20230330",
+            "hitachi_tennet_transformers_20230926"
+          ],
+          "first_relevant_rank": {
+            "bm25": null,
+            "tfidf": null
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": null,
+              "mrr_at_10": null,
+              "p_at_5_eligible": false,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "unknown_judgment_in_top_5",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [
+                "hitachi_tennet_hvdc_20230330",
+                "hitachi_tennet_transformers_20230926"
+              ],
+              "mrr_at_10_unknown_doc_ids": [
+                "hitachi_tennet_hvdc_20230330",
+                "hitachi_tennet_transformers_20230926"
+              ],
+              "returned_count": 5
+            },
+            "tfidf": {
+              "p_at_5": null,
+              "mrr_at_10": null,
+              "p_at_5_eligible": false,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "unknown_judgment_in_top_5",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [
+                "hitachi_tennet_hvdc_20230330",
+                "hitachi_tennet_transformers_20230926"
+              ],
+              "mrr_at_10_unknown_doc_ids": [
+                "hitachi_tennet_hvdc_20230330",
+                "hitachi_tennet_transformers_20230926"
+              ],
+              "returned_count": 5
+            }
+          }
+        },
+        {
+          "query_id": "main08",
+          "query_text": "Sweden power transformers shunt reactors",
+          "focus_company": "Hitachi Energy",
+          "answer_status": "unknown",
+          "relevant_docs": [],
+          "unknown_docs": [
+            "hitachi_svenska_20240821"
+          ],
+          "first_relevant_rank": {
+            "bm25": null,
+            "tfidf": null
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": null,
+              "mrr_at_10": null,
+              "p_at_5_eligible": false,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "unknown_judgment_in_top_5",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [
+                "hitachi_svenska_20240821"
+              ],
+              "mrr_at_10_unknown_doc_ids": [
+                "hitachi_svenska_20240821"
+              ],
+              "returned_count": 8
+            },
+            "tfidf": {
+              "p_at_5": null,
+              "mrr_at_10": null,
+              "p_at_5_eligible": false,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "unknown_judgment_in_top_5",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [
+                "hitachi_svenska_20240821"
+              ],
+              "mrr_at_10_unknown_doc_ids": [
+                "hitachi_svenska_20240821"
+              ],
+              "returned_count": 8
+            }
+          }
+        },
+        {
+          "query_id": "main09",
+          "query_text": "Europe small power transformers renewable projects",
+          "focus_company": "Hitachi Energy",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "hitachi_rwe_20240322"
+          ],
+          "unknown_docs": [
+            "hitachi_tennet_transformers_20230926"
+          ],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": null,
+              "mrr_at_10": null,
+              "p_at_5_eligible": false,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "unknown_judgment_in_top_5",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [
+                "hitachi_tennet_transformers_20230926"
+              ],
+              "mrr_at_10_unknown_doc_ids": [
+                "hitachi_tennet_transformers_20230926"
+              ],
+              "returned_count": 8
+            },
+            "tfidf": {
+              "p_at_5": null,
+              "mrr_at_10": null,
+              "p_at_5_eligible": false,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "unknown_judgment_in_top_5",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [
+                "hitachi_tennet_transformers_20230926"
+              ],
+              "mrr_at_10_unknown_doc_ids": [
+                "hitachi_tennet_transformers_20230926"
+              ],
+              "returned_count": 8
+            }
+          }
+        },
+        {
+          "query_id": "main10",
+          "query_text": "Zurich transformer delivery substation",
+          "focus_company": "Hitachi Energy",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "hitachi_ewz_20240517"
+          ],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 6
+            },
+            "tfidf": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 6
+            }
+          }
+        },
+        {
+          "query_id": "main11",
+          "query_text": "SF6 free medium voltage switchgear framework",
+          "focus_company": "Schneider Electric",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "schneider_eon_20250804"
+          ],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 4
+            },
+            "tfidf": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 4
+            }
+          }
+        },
+        {
+          "query_id": "main12",
+          "query_text": "prefabricated modular data center technology agreement",
+          "focus_company": "Schneider Electric",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "schneider_compass_20231109"
+          ],
+          "unknown_docs": [
+            "schneider_switch_20251119",
+            "schneider_compass_pod_20250909"
+          ],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": null,
+              "mrr_at_10": null,
+              "p_at_5_eligible": false,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "unknown_judgment_in_top_5",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [
+                "schneider_compass_pod_20250909",
+                "schneider_switch_20251119"
+              ],
+              "mrr_at_10_unknown_doc_ids": [
+                "schneider_compass_pod_20250909",
+                "schneider_switch_20251119"
+              ],
+              "returned_count": 6
+            },
+            "tfidf": {
+              "p_at_5": null,
+              "mrr_at_10": null,
+              "p_at_5_eligible": false,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "unknown_judgment_in_top_5",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [
+                "schneider_compass_pod_20250909",
+                "schneider_switch_20251119"
+              ],
+              "mrr_at_10_unknown_doc_ids": [
+                "schneider_compass_pod_20250909",
+                "schneider_switch_20251119"
+              ],
+              "returned_count": 6
+            }
+          }
+        },
+        {
+          "query_id": "probe01",
+          "query_text": "lithium battery gigafactory smart manufacturing collaboration",
+          "focus_company": "Schneider Electric",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "schneider_prologium_20240515"
+          ],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 5
+            },
+            "tfidf": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 5
+            }
+          }
+        },
+        {
+          "query_id": "probe02",
+          "query_text": "completed delivery of all reserved data center equipment",
+          "focus_company": "Schneider Electric",
+          "answer_status": "no_answer",
+          "relevant_docs": [],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": null,
+            "tfidf": null
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.0,
+              "mrr_at_10": 0.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 6
+            },
+            "tfidf": {
+              "p_at_5": 0.0,
+              "mrr_at_10": 0.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 6
+            }
+          }
+        },
+        {
+          "query_id": "probe03",
+          "query_text": "equipment supplied to unnamed private customer",
+          "focus_company": "GE Vernova",
+          "answer_status": "unknown",
+          "relevant_docs": [],
+          "unknown_docs": [
+            "gev_crusoe_20250722",
+            "gev_whyalla_20241120"
+          ],
+          "first_relevant_rank": {
+            "bm25": null,
+            "tfidf": null
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.0,
+              "mrr_at_10": null,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [
+                "gev_whyalla_20241120"
+              ],
+              "returned_count": 10
+            },
+            "tfidf": {
+              "p_at_5": 0.0,
+              "mrr_at_10": null,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [
+                "gev_whyalla_20241120"
+              ],
+              "returned_count": 10
+            }
+          }
+        },
+        {
+          "query_id": "probe04",
+          "query_text": "retail grocery refrigeration purchasing contract",
+          "focus_company": "Hitachi Energy",
+          "answer_status": "no_answer",
+          "relevant_docs": [],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": null,
+            "tfidf": null
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.0,
+              "mrr_at_10": 0.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 4
+            },
+            "tfidf": {
+              "p_at_5": 0.0,
+              "mrr_at_10": 0.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 4
+            }
+          }
+        }
+      ]
+    },
+    "heldout": {
+      "documents": 20,
+      "queries": 16,
+      "relevant": 11,
+      "nonrelevant": 304,
+      "unknown": 5,
+      "judgment_coverage": 0.984375,
+      "answer_counts": {
+        "answerable": 9,
+        "unknown": 3,
+        "no_answer": 4
+      },
+      "no_answer_with_hits": {
+        "bm25": 3,
+        "tfidf": 3
+      },
+      "metrics": {
+        "p_at_5": {
+          "paired_queries": [
+            "main01",
+            "main02",
+            "main03",
+            "main04",
+            "main05",
+            "main06",
+            "main10",
+            "probe01"
+          ],
+          "means": {
+            "bm25": 0.25,
+            "tfidf": 0.25
+          }
+        },
+        "mrr_at_10": {
+          "paired_queries": [
+            "main01",
+            "main02",
+            "main03",
+            "main04",
+            "main05",
+            "main06",
+            "main10",
+            "probe01"
+          ],
+          "means": {
+            "bm25": 1.0,
+            "tfidf": 1.0
+          }
+        }
+      },
+      "per_query": [
+        {
+          "query_id": "main01",
+          "query_text": "wind turbines SunZia renewable project",
+          "focus_company": "GE Vernova",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "gev_sunzia_20240109"
+          ],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            },
+            "tfidf": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            }
+          }
+        },
+        {
+          "query_id": "main02",
+          "query_text": "H class gas turbine coal conversion South Korea",
+          "focus_company": "GE Vernova",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "gev_kowepo_20240408"
+          ],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            },
+            "tfidf": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            }
+          }
+        },
+        {
+          "query_id": "main03",
+          "query_text": "wind farm turbines Romania",
+          "focus_company": "GE Vernova",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "gev_greenvolt_gurbanesti_20251204",
+            "gev_greenvolt_ialomita_20251016"
+          ],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.4,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            },
+            "tfidf": {
+              "p_at_5": 0.4,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            }
+          }
+        },
+        {
+          "query_id": "main04",
+          "query_text": "wind repower upgrade Taiwan",
+          "focus_company": "GE Vernova",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "gev_taiwan_power_20251119"
+          ],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 9
+            },
+            "tfidf": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 9
+            }
+          }
+        },
+        {
+          "query_id": "main05",
+          "query_text": "wind turbine order Germany",
+          "focus_company": "GE Vernova",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "gev_enertrag_20250917",
+            "gev_prokon_20250916"
+          ],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.4,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            },
+            "tfidf": {
+              "p_at_5": 0.4,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            }
+          }
+        },
+        {
+          "query_id": "main06",
+          "query_text": "solar FLEXINVERTER project Turkey",
+          "focus_company": "GE Vernova",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "gev_kalyon_20240528"
+          ],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            },
+            "tfidf": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 10
+            }
+          }
+        },
+        {
+          "query_id": "main07",
+          "query_text": "HVDC offshore converter stations framework",
+          "focus_company": "Hitachi Energy",
+          "answer_status": "unknown",
+          "relevant_docs": [],
+          "unknown_docs": [
+            "hitachi_tennet_hvdc_20230330",
+            "hitachi_tennet_transformers_20230926"
+          ],
+          "first_relevant_rank": {
+            "bm25": null,
+            "tfidf": null
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": null,
+              "mrr_at_10": null,
+              "p_at_5_eligible": false,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "unknown_judgment_in_top_5",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [
+                "hitachi_tennet_hvdc_20230330",
+                "hitachi_tennet_transformers_20230926"
+              ],
+              "mrr_at_10_unknown_doc_ids": [
+                "hitachi_tennet_hvdc_20230330",
+                "hitachi_tennet_transformers_20230926"
+              ],
+              "returned_count": 5
+            },
+            "tfidf": {
+              "p_at_5": null,
+              "mrr_at_10": null,
+              "p_at_5_eligible": false,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "unknown_judgment_in_top_5",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [
+                "hitachi_tennet_hvdc_20230330",
+                "hitachi_tennet_transformers_20230926"
+              ],
+              "mrr_at_10_unknown_doc_ids": [
+                "hitachi_tennet_hvdc_20230330",
+                "hitachi_tennet_transformers_20230926"
+              ],
+              "returned_count": 5
+            }
+          }
+        },
+        {
+          "query_id": "main08",
+          "query_text": "Sweden power transformers shunt reactors",
+          "focus_company": "Hitachi Energy",
+          "answer_status": "unknown",
+          "relevant_docs": [],
+          "unknown_docs": [
+            "hitachi_svenska_20240821"
+          ],
+          "first_relevant_rank": {
+            "bm25": null,
+            "tfidf": null
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": null,
+              "mrr_at_10": null,
+              "p_at_5_eligible": false,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "unknown_judgment_in_top_5",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [
+                "hitachi_svenska_20240821"
+              ],
+              "mrr_at_10_unknown_doc_ids": [
+                "hitachi_svenska_20240821"
+              ],
+              "returned_count": 6
+            },
+            "tfidf": {
+              "p_at_5": null,
+              "mrr_at_10": null,
+              "p_at_5_eligible": false,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "unknown_judgment_in_top_5",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [
+                "hitachi_svenska_20240821"
+              ],
+              "mrr_at_10_unknown_doc_ids": [
+                "hitachi_svenska_20240821"
+              ],
+              "returned_count": 6
+            }
+          }
+        },
+        {
+          "query_id": "main09",
+          "query_text": "Europe small power transformers renewable projects",
+          "focus_company": "Hitachi Energy",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "hitachi_rwe_20240322"
+          ],
+          "unknown_docs": [
+            "hitachi_tennet_transformers_20230926"
+          ],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": null,
+              "mrr_at_10": null,
+              "p_at_5_eligible": false,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "unknown_judgment_in_top_5",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [
+                "hitachi_tennet_transformers_20230926"
+              ],
+              "mrr_at_10_unknown_doc_ids": [
+                "hitachi_tennet_transformers_20230926"
+              ],
+              "returned_count": 6
+            },
+            "tfidf": {
+              "p_at_5": null,
+              "mrr_at_10": null,
+              "p_at_5_eligible": false,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "unknown_judgment_in_top_5",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [
+                "hitachi_tennet_transformers_20230926"
+              ],
+              "mrr_at_10_unknown_doc_ids": [
+                "hitachi_tennet_transformers_20230926"
+              ],
+              "returned_count": 6
+            }
+          }
+        },
+        {
+          "query_id": "main10",
+          "query_text": "Zurich transformer delivery substation",
+          "focus_company": "Hitachi Energy",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "hitachi_ewz_20240517"
+          ],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 4
+            },
+            "tfidf": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 4
+            }
+          }
+        },
+        {
+          "query_id": "main11",
+          "query_text": "SF6 free medium voltage switchgear framework",
+          "focus_company": "Schneider Electric",
+          "answer_status": "no_answer",
+          "relevant_docs": [],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": null,
+            "tfidf": null
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.0,
+              "mrr_at_10": 0.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "empty_ranking",
+              "mrr_at_10_reason": "empty_ranking",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 0
+            },
+            "tfidf": {
+              "p_at_5": 0.0,
+              "mrr_at_10": 0.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "empty_ranking",
+              "mrr_at_10_reason": "empty_ranking",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 0
+            }
+          }
+        },
+        {
+          "query_id": "main12",
+          "query_text": "prefabricated modular data center technology agreement",
+          "focus_company": "Schneider Electric",
+          "answer_status": "no_answer",
+          "relevant_docs": [],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": null,
+            "tfidf": null
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.0,
+              "mrr_at_10": 0.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 1
+            },
+            "tfidf": {
+              "p_at_5": 0.0,
+              "mrr_at_10": 0.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 1
+            }
+          }
+        },
+        {
+          "query_id": "probe01",
+          "query_text": "lithium battery gigafactory smart manufacturing collaboration",
+          "focus_company": "Schneider Electric",
+          "answer_status": "answerable",
+          "relevant_docs": [
+            "schneider_prologium_20240515"
+          ],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": 1,
+            "tfidf": 1
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 1
+            },
+            "tfidf": {
+              "p_at_5": 0.2,
+              "mrr_at_10": 1.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 1
+            }
+          }
+        },
+        {
+          "query_id": "probe02",
+          "query_text": "completed delivery of all reserved data center equipment",
+          "focus_company": "Schneider Electric",
+          "answer_status": "no_answer",
+          "relevant_docs": [],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": null,
+            "tfidf": null
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.0,
+              "mrr_at_10": 0.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 1
+            },
+            "tfidf": {
+              "p_at_5": 0.0,
+              "mrr_at_10": 0.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 1
+            }
+          }
+        },
+        {
+          "query_id": "probe03",
+          "query_text": "equipment supplied to unnamed private customer",
+          "focus_company": "GE Vernova",
+          "answer_status": "unknown",
+          "relevant_docs": [],
+          "unknown_docs": [
+            "gev_crusoe_20250722"
+          ],
+          "first_relevant_rank": {
+            "bm25": null,
+            "tfidf": null
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.0,
+              "mrr_at_10": null,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [
+                "gev_crusoe_20250722"
+              ],
+              "returned_count": 10
+            },
+            "tfidf": {
+              "p_at_5": 0.0,
+              "mrr_at_10": null,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": false,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "unknown_judgment_in_top_10",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [
+                "gev_crusoe_20250722"
+              ],
+              "returned_count": 10
+            }
+          }
+        },
+        {
+          "query_id": "probe04",
+          "query_text": "retail grocery refrigeration purchasing contract",
+          "focus_company": "Hitachi Energy",
+          "answer_status": "no_answer",
+          "relevant_docs": [],
+          "unknown_docs": [],
+          "first_relevant_rank": {
+            "bm25": null,
+            "tfidf": null
+          },
+          "scores": {
+            "bm25": {
+              "p_at_5": 0.0,
+              "mrr_at_10": 0.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 3
+            },
+            "tfidf": {
+              "p_at_5": 0.0,
+              "mrr_at_10": 0.0,
+              "p_at_5_eligible": true,
+              "mrr_at_10_eligible": true,
+              "p_at_5_reason": "ok",
+              "mrr_at_10_reason": "ok",
+              "p_at_5_unknown_doc_ids": [],
+              "mrr_at_10_unknown_doc_ids": [],
+              "returned_count": 3
+            }
+          }
+        }
+      ]
+    }
+  },
+  "disagreements_or_unverified_quotes": [
+    {
+      "query_id": "main09",
+      "doc_id": "hitachi_tennet_transformers_20230926",
+      "second_pass": "N"
+    },
+    {
+      "query_id": "main08",
+      "doc_id": "hitachi_svenska_20240821",
+      "second_pass": "R"
+    },
+    {
+      "query_id": "main07",
+      "doc_id": "hitachi_tennet_hvdc_20230330",
+      "second_pass": "R"
+    },
+    {
+      "query_id": "dev03",
+      "doc_id": "schneider_digitalrealty_20251119",
+      "second_pass": "R"
+    },
+    {
+      "query_id": "dev04",
+      "doc_id": "schneider_switch_20251119",
+      "second_pass": "R"
+    },
+    {
+      "query_id": "dev01",
+      "doc_id": "gev_whyalla_20241120",
+      "second_pass": "N"
+    },
+    {
+      "query_id": "main12",
+      "doc_id": "schneider_switch_20251119",
+      "second_pass": "N"
+    },
+    {
+      "query_id": "main07",
+      "doc_id": "hitachi_tennet_transformers_20230926",
+      "second_pass": "N"
+    },
+    {
+      "query_id": "main12",
+      "doc_id": "schneider_compass_pod_20250909",
+      "second_pass": "R"
+    },
+    {
+      "query_id": "probe03",
+      "doc_id": "gev_whyalla_20241120",
+      "second_pass": "N"
+    }
+  ],
+  "posthoc_evidence_audit": {
+    "query_id": "probe03",
+    "doc_id": "gev_crusoe_20250722",
+    "reason": "The cited deal explicitly identifies Crusoe. The quote does not support the unnamed-buyer constraint."
+  }
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search company supply-chain evidence in a small, inspectable text collection.">
+  <title>ChainFinder · Supply-chain evidence search</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="ChainFinder home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>ChainFinder<span class="brand-dot">.</span></a>
+      <span class="header-label">CS 410 <span aria-hidden="true">/</span> Research prototype</span>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="intro" aria-labelledby="page-title">
+      <div class="intro-copy">
+        <p class="eyebrow"><span class="small-line" aria-hidden="true"></span>Follow the evidence</p>
+        <h1 id="page-title">Company supply-chain<br><span>evidence search.</span></h1>
+        <p class="lead">Find relevant passages about power equipment companies, products, suppliers, and customers. Inspect the source behind every result.</p>
+      </div>
+      <aside class="corpus-summary" aria-label="Collection summary">
+        <span id="dataset-badge" class="dataset-badge pending">Loading collection</span>
+        <dl class="corpus-counts">
+          <div><dt>Documents</dt><dd id="document-count">—</dd></div>
+          <div><dt>Passages</dt><dd id="passage-count">—</dd></div>
+          <div><dt>Companies</dt><dd id="company-count">—</dd></div>
+        </dl>
+        <p id="collection-date" class="collection-date">Checking the local collection…</p>
+      </aside>
+    </section>
+
+    <section class="search-panel" aria-labelledby="search-heading">
+      <h2 id="search-heading" class="sr-only">Search the collection</h2>
+      <form id="search-form">
+        <label class="field-label query-label" for="query">What are you looking for?</label>
+        <div class="query-row">
+          <div class="query-input-wrap"><span class="search-icon" aria-hidden="true"></span><input id="query" name="q" type="search" placeholder="Try a company, product, or business segment" required maxlength="500" autocomplete="off"></div>
+          <button id="search-button" class="primary-button" type="submit"><span class="button-spinner" aria-hidden="true"></span><span id="search-button-label">Search evidence</span><span class="button-arrow" aria-hidden="true">↗</span></button>
+        </div>
+        <div class="filters">
+          <div class="filter-field"><label for="method">Retrieval method</label><select id="method" name="method"><option value="bm25">BM25</option><option value="tfidf">TF-IDF</option></select></div>
+          <div class="filter-field"><label for="company">Company</label><select id="company" name="company"><option value="">Any company</option></select></div>
+          <div class="filter-field"><label for="relation">Relationship to company</label><select id="relation" name="relation" disabled aria-describedby="relation-help"><option value="">All relationships</option><option value="upstream">Upstream suppliers</option><option value="downstream">Downstream customers</option></select></div>
+        </div>
+        <div class="filter-help"><p id="relation-help">Select a company to filter relationship direction.</p><p>BM25 ranks matching terms; TF-IDF provides a comparison.</p></div>
+      </form>
+      <div class="sample-queries" aria-label="Example searches"><span>Try a search</span><button type="button" data-query="transformers and switchgear">Transformers &amp; switchgear <span aria-hidden="true">↗</span></button><button type="button" data-query="power equipment supplier">Equipment suppliers <span aria-hidden="true">↗</span></button><button type="button" data-query="grid modernization">Grid modernization <span aria-hidden="true">↗</span></button></div>
+    </section>
+
+    <section id="dataset-notice" class="dataset-notice" aria-label="Collection information"><span class="notice-symbol" aria-hidden="true">i</span><div><strong id="dataset-notice-title">Checking collection provenance</strong><p id="dataset-notice-text">The collection type and its limitations will appear here.</p></div></section>
+    <p id="status-error" class="status-error" role="status" hidden></p>
+
+    <section class="results-section" aria-labelledby="results-heading">
+      <div class="results-topline"><div><p class="eyebrow results-eyebrow">Search workspace</p><h2 id="results-heading">Evidence, with context</h2></div><span id="results-meta" class="results-meta"></span></div>
+      <p id="results-announcement" class="sr-only" role="status" aria-live="polite"></p>
+      <div id="results" aria-busy="false">
+        <div class="empty-state"><div class="empty-illustration" aria-hidden="true"><span></span><span></span><span></span></div><h3>A starting point for your research</h3><p>Search the collection to explore relevant passages and candidate relationships. Every result keeps its source attached.</p></div>
+      </div>
+    </section>
+
+    <section class="interpretation-note" aria-labelledby="interpretation-heading"><div><span class="note-index" aria-hidden="true">01 /</span><h2 id="interpretation-heading">Evidence needs interpretation.</h2></div><p>Check who placed the order, who supplies the equipment, and whether delivery has occurred. A project site can identify the intended user while leaving the direct buyer unknown.</p></section>
+    <details id="limitations-details" class="limitations" hidden><summary>Collection limitations</summary><ul id="limitations-list"></ul></details>
+  </main>
+
+  <footer class="site-footer"><span>ChainFinder</span><p>Research evidence, not investment advice.</p><span>Sources first. Claims second.</span></footer>
+</body>
+</html>

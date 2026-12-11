@@ -1,0 +1,52 @@
+[
+  {
+    "candidate_id": "schneider_compass_pod_20250909:r0000",
+    "customer": "Compass Datacenters",
+    "doc_id": "schneider_compass_pod_20250909",
+    "event_status": "ongoing_supply",
+    "evidence_quote": "Schneider Electric has begun manufacturing the Prefabricated Modular EcoStruxure Pods for customers. The first units will be deployed at a Compass Datacenters campus later this fall.",
+    "extraction": {
+      "job_id": "schneider_compass_pod_20250909:extract",
+      "model_id": "openai/gpt-4.1-mini-2025-04-14",
+      "prompt_sha256": "e8b933407d63f3cc33ce1a8d0c8d58e0580b58718816c58462b46ec7a5d6794c"
+    },
+    "label_source": "llm",
+    "product": "Prefabricated Modular EcoStruxure Pods",
+    "provenance": {
+      "accessed_at": "2026-11-22T22:31:29.955766+00:00",
+      "char_end": 4173,
+      "char_start": 3991,
+      "company": "Schneider Electric",
+      "document_text_sha256": "7da5dc5fa93281a7826249f63e7285fc4fb573cf8eca48aeb04a39947ed3e130",
+      "id": "schneider_compass_pod_20250909",
+      "passage_ids": [
+        "schneider_compass_pod_20250909:p0003"
+      ],
+      "published_date": "2025-09-09",
+      "source_type": "official_announcement",
+      "title": "Compass Datacenters and Schneider Electric Announce Prefabricated White Space Module to Accelerate Data Center Delivery Timelines",
+      "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/Compass-Datacenters-and-Schneider-Electric-Announce-Prefabricated-White-Space-Module-to-Accelerate-Data-Center-Delivery-Timelines-68af2d56cbd7ebbcda05501d/"
+    },
+    "quarantine_reason": "verifier_uncertain",
+    "relation_type": "supply",
+    "supplier": "Schneider Electric",
+    "verification": {
+      "direction_correct": false,
+      "event_status_supported": false,
+      "evidence_provenance": {
+        "char_end": 4173,
+        "char_start": 3991,
+        "passage_ids": [
+          "schneider_compass_pod_20250909:p0003"
+        ]
+      },
+      "evidence_quote": "Schneider Electric has begun manufacturing the Prefabricated Modular EcoStruxure Pods for customers. The first units will be deployed at a Compass Datacenters campus later this fall.",
+      "job_id": "schneider_compass_pod_20250909:r0000:verify",
+      "model_id": "openai/gpt-4.1-2025-04-14",
+      "prompt_sha256": "e895e1f1366b992f9959e7fd5003c3fa4d802ed972048f6233c1ffdc4fb0484d",
+      "reason": "The passage states that Schneider Electric is manufacturing the pods for customers and that the first units will be deployed at a Compass Datacenters campus, but it does not explicitly confirm that Compass Datacenters is the direct customer or buyer. Deployment at a campus does not establish the direct supply relationship.",
+      "verdict": "uncertain"
+    },
+    "verification_status": "quarantined"
+  }
+]

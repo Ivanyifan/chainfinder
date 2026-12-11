@@ -1,0 +1,347 @@
+[
+  {
+    "id": "ge_vernova",
+    "name": "GE Vernova",
+    "aliases": [
+      "GE Vernova Inc.",
+      "GE Vernova Inc",
+      "GEV"
+    ],
+    "entity_type": "company"
+  },
+  {
+    "id": "siemens_energy",
+    "name": "Siemens Energy",
+    "aliases": [
+      "Siemens Energy AG"
+    ],
+    "entity_type": "company"
+  },
+  {
+    "id": "hitachi_energy",
+    "name": "Hitachi Energy",
+    "aliases": [
+      "Hitachi Energy Ltd",
+      "Hitachi Energy Ltd."
+    ],
+    "entity_type": "company"
+  },
+  {
+    "id": "hitachi_energy_india",
+    "name": "Hitachi Energy India Limited",
+    "aliases": [
+      "Hitachi Energy India",
+      "POWERINDIA"
+    ],
+    "entity_type": "company",
+    "parent": "Hitachi Energy"
+  },
+  {
+    "id": "eaton",
+    "name": "Eaton",
+    "aliases": [
+      "Eaton Corporation",
+      "Eaton Corporation plc"
+    ],
+    "entity_type": "company"
+  },
+  {
+    "id": "schneider_electric",
+    "name": "Schneider Electric",
+    "aliases": [
+      "Schneider Electric SE"
+    ],
+    "entity_type": "company"
+  },
+  {
+    "id": "hubbell",
+    "name": "Hubbell",
+    "aliases": [
+      "Hubbell Incorporated",
+      "Hubbell Inc."
+    ],
+    "entity_type": "company"
+  },
+  {
+    "id": "city_utilities",
+    "name": "Springfield City Utilities",
+    "aliases": [
+      "City Utilities",
+      "City Utilities of Springfield"
+    ],
+    "entity_type": "public_utility"
+  },
+  {
+    "id": "xcel",
+    "name": "Xcel Energy",
+    "aliases": [
+      "Xcel Energy Inc.",
+      "Xcel Energy Inc"
+    ],
+    "entity_type": "company"
+  },
+  {
+    "id": "ntpc_rel",
+    "name": "NTPC Renewable Energy Limited",
+    "aliases": [
+      "NTPC REL",
+      "NTPC Renewable Energy Ltd."
+    ],
+    "entity_type": "company",
+    "parent": "NTPC Limited"
+  },
+  {
+    "id": "ntpc",
+    "name": "NTPC Limited",
+    "aliases": [
+      "NTPC LTD",
+      "NTPC Ltd."
+    ],
+    "entity_type": "company"
+  },
+  {
+    "id": "powergrid",
+    "name": "Power Grid Corporation of India Limited",
+    "aliases": [
+      "POWERGRID",
+      "Power Grid Corporation of India",
+      "PGCIL"
+    ],
+    "entity_type": "company"
+  },
+  {
+    "id": "snopud",
+    "name": "Snohomish County Public Utility District",
+    "aliases": [
+      "Snohomish PUD",
+      "Snohomish County PUD"
+    ],
+    "entity_type": "public_utility"
+  },
+  {
+    "id": "ny_creates",
+    "name": "NY CREATES",
+    "aliases": [
+      "New York Center for Research, Economic Advancement, Technology, Engineering and Science"
+    ],
+    "entity_type": "nonprofit"
+  },
+  {
+    "id": "digital_realty",
+    "name": "Digital Realty",
+    "aliases": [
+      "Digital Realty Trust",
+      "Digital Realty Trust Inc.",
+      "DLR"
+    ],
+    "entity_type": "company"
+  },
+  {
+    "id": "switch",
+    "name": "Switch",
+    "aliases": [
+      "Switch Inc.",
+      "Switch, Inc."
+    ],
+    "entity_type": "company"
+  },
+  {
+    "id": "crusoe",
+    "name": "Crusoe",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "pattern_energy",
+    "name": "Pattern Energy",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "korea_western_power",
+    "name": "Korea Western Power",
+    "aliases": [
+      "KOWEPO",
+      "Korea Western Power Co.,Ltd"
+    ],
+    "entity_type": "organization"
+  },
+  {
+    "id": "korea_electric_power_corporation",
+    "name": "Korea Electric Power Corporation",
+    "aliases": [
+      "KEPCO"
+    ],
+    "entity_type": "organization"
+  },
+  {
+    "id": "rwe",
+    "name": "RWE",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "tennessee_valley_authority",
+    "name": "Tennessee Valley Authority",
+    "aliases": [
+      "TVA"
+    ],
+    "entity_type": "organization"
+  },
+  {
+    "id": "royal_golden_eagle",
+    "name": "Royal Golden Eagle",
+    "aliases": [
+      "RGE"
+    ],
+    "entity_type": "organization"
+  },
+  {
+    "id": "east_asia_power_yangjiang_co_ltd",
+    "name": "East Asia Power (Yangjiang) Co., Ltd.",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "beijing_energy_international_holding_co_ltd",
+    "name": "Beijing Energy International Holding Co., Ltd.",
+    "aliases": [
+      "BJEI"
+    ],
+    "entity_type": "organization"
+  },
+  {
+    "id": "greenvolt",
+    "name": "Greenvolt",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "taiwan_power_company",
+    "name": "Taiwan Power Company",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "enertrag",
+    "name": "Enertrag",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "prokon",
+    "name": "Prokon",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "sepcoiii_electric_power_construction_co_ltd",
+    "name": "SEPCOIII Electric Power Construction Co., Ltd.",
+    "aliases": [
+      "SEPCOIII"
+    ],
+    "entity_type": "organization"
+  },
+  {
+    "id": "kalyon_pv",
+    "name": "Kalyon PV",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "kalyon_enerji",
+    "name": "Kalyon Enerji",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "louisville_gas_and_electric_company",
+    "name": "Louisville Gas and Electric Company",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "kentucky_utilities_company",
+    "name": "Kentucky Utilities Company",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "kiewit",
+    "name": "Kiewit",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "svenska_kraftn_t",
+    "name": "Svenska kraftnät",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "ewz",
+    "name": "ewz",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "acerez",
+    "name": "ACEREZ",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "acciona",
+    "name": "ACCIONA",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "cobra",
+    "name": "COBRA",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "endeavour_energy",
+    "name": "Endeavour Energy",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "tennet",
+    "name": "TenneT",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "petrofac",
+    "name": "Petrofac",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "e_on",
+    "name": "E.ON",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "compass_datacenters",
+    "name": "Compass Datacenters",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "prologium",
+    "name": "ProLogium",
+    "aliases": [],
+    "entity_type": "organization"
+  },
+  {
+    "id": "atco_australia",
+    "name": "ATCO Australia",
+    "aliases": [],
+    "entity_type": "company"
+  }
+]

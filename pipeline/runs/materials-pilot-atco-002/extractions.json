@@ -1,0 +1,324 @@
+[
+  {
+    "candidate_id": "gev_cityutilities_20250328:r0000",
+    "customer": "Springfield City Utilities",
+    "doc_id": "gev_cityutilities_20250328",
+    "event_status": "announced_order",
+    "evidence_quote": "GE Vernova Inc. (NYSE: GEV) today announced that it secured an order from the municipal utility of Springfield City Utilities, Missouri (CU) for three units of its innovative LM6000VELOX* aeroderivative gas turbine packages aiming to expand electric generation capacity at CU’s 100 Megawatt (MW) McCartney Generating Station, located in Springfield, Greene County, Missouri.",
+    "extraction": {
+      "job_id": "gev_cityutilities_20250328:extract",
+      "model_id": "openai/gpt-4.1-mini-2025-04-14",
+      "prompt_sha256": "e8b933407d63f3cc33ce1a8d0c8d58e0580b58718816c58462b46ec7a5d6794c"
+    },
+    "label_source": "llm",
+    "product": "three units of LM6000VELOX aeroderivative gas turbine packages",
+    "provenance": {
+      "accessed_at": "2026-11-22T22:31:12.336571+00:00",
+      "char_end": 1041,
+      "char_start": 667,
+      "company": "GE Vernova",
+      "document_text_sha256": "89b2813fdc6cb85ee871895dd1d30c48cda5abc4fd91d42633c44d14882ba231",
+      "id": "gev_cityutilities_20250328",
+      "passage_ids": [
+        "gev_cityutilities_20250328:p0000"
+      ],
+      "published_date": "2025-03-28",
+      "source_type": "official_announcement",
+      "title": "GE Vernova’s aeroderivative technology to provide reliable power and help ensure grid stability with high efficiency in Missouri",
+      "url": "https://www.gevernova.com/news/press-releases/ge-vernova-aeroderivative-provide-reliable-power-help-ensure-grid"
+    },
+    "relation_type": "supply",
+    "supplier": "GE Vernova",
+    "verification_status": "pending"
+  },
+  {
+    "candidate_id": "gev_tva_20240506:r0000",
+    "customer": "Tennessee Valley Authority",
+    "doc_id": "gev_tva_20240506",
+    "event_status": "announced_order",
+    "evidence_quote": "GE Vernova Inc. (NYSE: GEV) today announced it has secured an order for 16 of its aeroderivative LM6000VELOX* package solutions, each including an LM6000* gas turbine and a generator, to be installed at Tennessee Valley Authority (TVA)’s Kingston Energy Complex on the Clinch River arm of Watts Bar Reservoir near Kingston, Tennessee.",
+    "extraction": {
+      "job_id": "gev_tva_20240506:extract",
+      "model_id": "openai/gpt-4.1-mini-2025-04-14",
+      "prompt_sha256": "e8b933407d63f3cc33ce1a8d0c8d58e0580b58718816c58462b46ec7a5d6794c"
+    },
+    "label_source": "llm",
+    "product": "16 aeroderivative LM6000VELOX package solutions, each including an LM6000 gas turbine and a generator",
+    "provenance": {
+      "accessed_at": "2026-11-22T22:31:16.314043+00:00",
+      "char_end": 890,
+      "char_start": 556,
+      "company": "GE Vernova",
+      "document_text_sha256": "76bcac242762e18182e6a3420661ecd0e61a30eacf411af7d8853d42d4076329",
+      "id": "gev_tva_20240506",
+      "passage_ids": [
+        "gev_tva_20240506:p0000"
+      ],
+      "published_date": "2024-05-06",
+      "source_type": "official_announcement",
+      "title": "GE Vernova inks milestone aeroderivative order to help enhance the stability of the energy grid in the Tennessee region",
+      "url": "https://www.gevernova.com/news/press-releases/ge-vernova-inks-milestone-aeroderivative-order-help-enhance-stability-energy-grid-tennessee-region"
+    },
+    "relation_type": "supply",
+    "supplier": "GE Vernova",
+    "verification_status": "pending"
+  },
+  {
+    "candidate_id": "gev_whyalla_20241120:r0000",
+    "customer": "ATCO Australia",
+    "doc_id": "gev_whyalla_20241120",
+    "event_status": "announced_order",
+    "evidence_quote": "GE Vernova announced it has secured an order with ATCO Australia for four LM6000VELOX units with commissioning expected in early 2026.",
+    "extraction": {
+      "job_id": "gev_whyalla_20241120:extract",
+      "model_id": "openai/gpt-4.1-mini-2025-04-14",
+      "prompt_sha256": "e8b933407d63f3cc33ce1a8d0c8d58e0580b58718816c58462b46ec7a5d6794c"
+    },
+    "label_source": "llm",
+    "product": "four LM6000VELOX units",
+    "provenance": {
+      "accessed_at": "2026-11-22T22:31:16.715332+00:00",
+      "char_end": 1095,
+      "char_start": 961,
+      "company": "GE Vernova",
+      "document_text_sha256": "c0f4e61501c54aeaef21e61b1a0286077aa9ada6ad090ff83b8bf81997eaee8c",
+      "id": "gev_whyalla_20241120",
+      "passage_ids": [
+        "gev_whyalla_20241120:p0000",
+        "gev_whyalla_20241120:p0001"
+      ],
+      "published_date": "2024-11-20",
+      "source_type": "official_announcement",
+      "title": "GE Vernova announces its first 100 percent hydrogen-fueled aeroderivative gas turbine solution",
+      "url": "https://www.gevernova.com/news/press-releases/ge-vernova-announces-first-100-percent-hydrogen-aeroderivative-gas-whyalla"
+    },
+    "relation_type": "supply",
+    "supplier": "GE Vernova",
+    "verification_status": "pending"
+  },
+  {
+    "candidate_id": "hitachi_ntpc_20221019:r0000",
+    "customer": "NTPC Renewable Energy Limited",
+    "doc_id": "hitachi_ntpc_20221019",
+    "event_status": "announced_order",
+    "evidence_quote": "Hitachi Energy India Limited (Hitachi Energy) has been awarded a contract by NTPC Renewable Energy Limited (NTPC REL) to supply power transformers for their upcoming 4.75 GW renewable energy park in Gujarat",
+    "extraction": {
+      "job_id": "hitachi_ntpc_20221019:extract",
+      "model_id": "openai/gpt-4.1-mini-2025-04-14",
+      "prompt_sha256": "e8b933407d63f3cc33ce1a8d0c8d58e0580b58718816c58462b46ec7a5d6794c"
+    },
+    "label_source": "llm",
+    "product": "power transformers",
+    "provenance": {
+      "accessed_at": "2026-11-22T22:31:15.402294+00:00",
+      "char_end": 548,
+      "char_start": 342,
+      "company": "Hitachi Energy India Limited",
+      "document_text_sha256": "e444338e4d4b3f7aad3b0f6a3a68a24873b9f1575a4c5ff7e07615ba16c38ff2",
+      "id": "hitachi_ntpc_20221019",
+      "passage_ids": [
+        "hitachi_ntpc_20221019:p0000"
+      ],
+      "published_date": "2022-10-19",
+      "source_type": "official_announcement",
+      "title": "Hitachi Energy to supply power transformers for India’s largest renewable energy park",
+      "url": "https://www.hitachienergy.com/us/en/news-and-events/press-releases/2022/10/hitachi-energy-to-supply-power-transformers-for-india-s-largest-renewable-energy-park"
+    },
+    "relation_type": "supply",
+    "supplier": "Hitachi Energy India Limited",
+    "verification_status": "pending"
+  },
+  {
+    "candidate_id": "hitachi_powergrid_20250626:r0000",
+    "customer": "Power Grid Corporation of India Limited",
+    "doc_id": "hitachi_powergrid_20250626",
+    "event_status": "announced_order",
+    "evidence_quote": "Hitachi Energy India Limited (“Hitachi Energy India” or “the Company”) has received an order from Power Grid Corporation of India Limited (“POWERGRID”) to supply 30 units of 765-kilovolt (kV) 500 megavolt-ampere (MVA) single-phase transformers.",
+    "extraction": {
+      "job_id": "hitachi_powergrid_20250626:extract",
+      "model_id": "openai/gpt-4.1-mini-2025-04-14",
+      "prompt_sha256": "e8b933407d63f3cc33ce1a8d0c8d58e0580b58718816c58462b46ec7a5d6794c"
+    },
+    "label_source": "llm",
+    "product": "30 units of 765-kilovolt (kV) 500 megavolt-ampere (MVA) single-phase transformers",
+    "provenance": {
+      "accessed_at": "2026-11-22T22:31:14.711151+00:00",
+      "char_end": 648,
+      "char_start": 404,
+      "company": "Hitachi Energy India Limited",
+      "document_text_sha256": "f27dbfd15906f17671c78e1ba691db17c63fdbc9f4e8d6190aa4c90b3f0ddfaf",
+      "id": "hitachi_powergrid_20250626",
+      "passage_ids": [
+        "hitachi_powergrid_20250626:p0000"
+      ],
+      "published_date": "2025-06-26",
+      "source_type": "official_announcement",
+      "title": "Hitachi Energy India to deliver 765 kV transformers to Power Grid Corporation of India Limited to advance country’s grid expansion",
+      "url": "https://www.hitachienergy.com/us/en/news-and-events/press-releases/2025/06/hitachi-energy-india-to-deliver-765-kv-transformers-to-power-grid-corporation-of-india-limited-to-advance-country-s-grid-expansion"
+    },
+    "relation_type": "supply",
+    "supplier": "Hitachi Energy India Limited",
+    "verification_status": "pending"
+  },
+  {
+    "candidate_id": "schneider_compass_20231109:r0000",
+    "customer": "Compass Datacenters",
+    "doc_id": "schneider_compass_20231109",
+    "event_status": "ongoing_supply",
+    "evidence_quote": "Since the inception of the initial agreement between the companies, Schneider Electric has manufactured and delivered about 150 modular data center solutions to Compass from its",
+    "extraction": {
+      "job_id": "schneider_compass_20231109:extract",
+      "model_id": "openai/gpt-4.1-mini-2025-04-14",
+      "prompt_sha256": "e8b933407d63f3cc33ce1a8d0c8d58e0580b58718816c58462b46ec7a5d6794c"
+    },
+    "label_source": "llm",
+    "product": "prefabricated modular data center solutions",
+    "provenance": {
+      "accessed_at": "2026-11-22T22:31:27.175575+00:00",
+      "char_end": 1282,
+      "char_start": 1105,
+      "company": "Schneider Electric",
+      "document_text_sha256": "c0a03120e22b1fe41ce1a4f383bebe8fdac60bb537ad5361d0ee8a760fddf098",
+      "id": "schneider_compass_20231109",
+      "passage_ids": [
+        "schneider_compass_20231109:p0000",
+        "schneider_compass_20231109:p0001"
+      ],
+      "published_date": "2023-11-09",
+      "source_type": "official_announcement",
+      "title": "Schneider Electric and Compass Datacenters Expand Partnership with $3 Billion Multi-Year Data Center Technology Agreement",
+      "url": "https://www.se.com/ww/en/about-us/newsroom/news/press-releases/schneider-electric-and-compass-datacenters-expand-partnership-with-3-billion-multi-year-data-center-technology-agreement-654b5f241ed6be922f0f0563/"
+    },
+    "relation_type": "supply",
+    "supplier": "Schneider Electric",
+    "verification_status": "pending"
+  },
+  {
+    "candidate_id": "schneider_compass_pod_20250909:r0000",
+    "customer": "Compass Datacenters",
+    "doc_id": "schneider_compass_pod_20250909",
+    "event_status": "ongoing_supply",
+    "evidence_quote": "Schneider Electric has begun manufacturing the Prefabricated Modular EcoStruxure Pods for customers. The first units will be deployed at a Compass Datacenters campus later this fall.",
+    "extraction": {
+      "job_id": "schneider_compass_pod_20250909:extract",
+      "model_id": "openai/gpt-4.1-mini-2025-04-14",
+      "prompt_sha256": "e8b933407d63f3cc33ce1a8d0c8d58e0580b58718816c58462b46ec7a5d6794c"
+    },
+    "label_source": "llm",
+    "product": "Prefabricated Modular EcoStruxure Pods",
+    "provenance": {
+      "accessed_at": "2026-11-22T22:31:29.955766+00:00",
+      "char_end": 4173,
+      "char_start": 3991,
+      "company": "Schneider Electric",
+      "document_text_sha256": "7da5dc5fa93281a7826249f63e7285fc4fb573cf8eca48aeb04a39947ed3e130",
+      "id": "schneider_compass_pod_20250909",
+      "passage_ids": [
+        "schneider_compass_pod_20250909:p0003"
+      ],
+      "published_date": "2025-09-09",
+      "source_type": "official_announcement",
+      "title": "Compass Datacenters and Schneider Electric Announce Prefabricated White Space Module to Accelerate Data Center Delivery Timelines",
+      "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/Compass-Datacenters-and-Schneider-Electric-Announce-Prefabricated-White-Space-Module-to-Accelerate-Data-Center-Delivery-Timelines-68af2d56cbd7ebbcda05501d/"
+    },
+    "relation_type": "supply",
+    "supplier": "Schneider Electric",
+    "verification_status": "pending"
+  },
+  {
+    "candidate_id": "schneider_digitalrealty_20251119:r0000",
+    "customer": "Digital Realty",
+    "doc_id": "schneider_digitalrealty_20251119",
+    "event_status": "supply_agreement",
+    "evidence_quote": "Schneider Electric, a global energy technology leader, today announced that Digital Realty, (NYSE: DLR) the leading global provider of carrier-neutral data center, colocation, and interconnection solutions, has signed a $373 million Supply Capacity Agreement (SCA) for Uninterruptible Power Supply (UPS), Low Voltage Switchgear (LVS), and Pre-Fabricated Skids.",
+    "extraction": {
+      "job_id": "schneider_digitalrealty_20251119:extract",
+      "model_id": "openai/gpt-4.1-mini-2025-04-14",
+      "prompt_sha256": "e8b933407d63f3cc33ce1a8d0c8d58e0580b58718816c58462b46ec7a5d6794c"
+    },
+    "label_source": "llm",
+    "product": "Uninterruptible Power Supply (UPS), Low Voltage Switchgear (LVS), and Pre-Fabricated Skids",
+    "provenance": {
+      "accessed_at": "2026-11-22T22:31:14.559190+00:00",
+      "char_end": 704,
+      "char_start": 344,
+      "company": "Schneider Electric",
+      "document_text_sha256": "60ae79f00d0b4fc6e778dcd244d2a69dd4b1eddb5627c6be4fd1ef024df5f6d7",
+      "id": "schneider_digitalrealty_20251119",
+      "passage_ids": [
+        "schneider_digitalrealty_20251119:p0000"
+      ],
+      "published_date": "2025-11-19",
+      "source_type": "official_announcement",
+      "title": "Schneider Electric and Digital Realty Announce $373M Supply Capacity Agreement to Meet Rising Data Center Demand",
+      "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-and-digital-realty-announce-373m-supply-capacity-agreement-to-meet-rising-data-center-demand-691d192005c0c16f5902ca3c/"
+    },
+    "relation_type": "supply",
+    "supplier": "Schneider Electric",
+    "verification_status": "pending"
+  },
+  {
+    "candidate_id": "schneider_eon_20250804:r0000",
+    "customer": "E.ON",
+    "doc_id": "schneider_eon_20250804",
+    "event_status": "supply_agreement",
+    "evidence_quote": "A long-term framework agreement has been signed to accelerate the deployment of SF₆-free medium-voltage equipment across E.ON’s network.\nSchneider Electric has been selected to supply a substantial share of E.ON’s medium-voltage switchgear requirements, covering both primary and secondary systems",
+    "extraction": {
+      "job_id": "schneider_eon_20250804:extract",
+      "model_id": "openai/gpt-4.1-mini-2025-04-14",
+      "prompt_sha256": "e8b933407d63f3cc33ce1a8d0c8d58e0580b58718816c58462b46ec7a5d6794c"
+    },
+    "label_source": "llm",
+    "product": "SF₆-free medium-voltage switchgear",
+    "provenance": {
+      "accessed_at": "2026-11-22T22:31:28.167029+00:00",
+      "char_end": 483,
+      "char_start": 186,
+      "company": "Schneider Electric",
+      "document_text_sha256": "e68ab0aface77e57ec32af333d0886faa60e749501fb7ad9c1a3d01880ec095b",
+      "id": "schneider_eon_20250804",
+      "passage_ids": [
+        "schneider_eon_20250804:p0000"
+      ],
+      "published_date": "2025-08-04",
+      "source_type": "official_announcement",
+      "title": "Schneider Electric and E.ON Sign Long-Term Agreement to Accelerate the Energy Transition with SF₆-Free Medium Voltage Switchgear",
+      "url": "https://www.se.com/ie/en/about-us/newsroom/news/press-releases/schneider-electric-and-e-on-sign-long-term-agreement-to-accelerate-the-energy-transition-with-sf%E2%82%86-free-medium-voltage-switchgear-68906dbe971d5d4cad0c0d08/"
+    },
+    "relation_type": "supply",
+    "supplier": "Schneider Electric",
+    "verification_status": "pending"
+  },
+  {
+    "candidate_id": "schneider_switch_20251119:r0000",
+    "customer": "Switch",
+    "doc_id": "schneider_switch_20251119",
+    "event_status": "supply_agreement",
+    "evidence_quote": "Schneider Electric, a global energy technology leader, and Switch, a premier provider of AI, cloud and enterprise data centers, today announced a two-phase supply capacity agreement (SCA) totaling $1.9 billion in sales. The milestone deal includes prefabricated power modules and the first North American deployment of chillers.",
+    "extraction": {
+      "job_id": "schneider_switch_20251119:extract",
+      "model_id": "openai/gpt-4.1-mini-2025-04-14",
+      "prompt_sha256": "e8b933407d63f3cc33ce1a8d0c8d58e0580b58718816c58462b46ec7a5d6794c"
+    },
+    "label_source": "llm",
+    "product": "prefabricated power modules and Uniflair chillers",
+    "provenance": {
+      "accessed_at": "2026-11-22T22:31:17.125963+00:00",
+      "char_end": 793,
+      "char_start": 465,
+      "company": "Schneider Electric",
+      "document_text_sha256": "805b03118381e2c91bdbca96546fac48d868a85b071161166d39228bce515cb9",
+      "id": "schneider_switch_20251119",
+      "passage_ids": [
+        "schneider_switch_20251119:p0000"
+      ],
+      "published_date": "2025-11-19",
+      "source_type": "official_announcement",
+      "title": "Schneider Electric and Switch Expand Partnership with $1.9 Billion Supply Capacity Agreement to Power AI Factories",
+      "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-and-switch-expand-partnership-with-1-9-billion-supply-capacity-agreement-to-power-ai-factories-691d16cc3a880bee320a9cc6"
+    },
+    "relation_type": "supply",
+    "supplier": "Schneider Electric",
+    "verification_status": "pending"
+  }
+]

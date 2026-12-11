@@ -1,0 +1,38 @@
+[
+  {
+    "id": "demo_transformers", "title": "SYNTHETIC: transformer supply example",
+    "company": "GridForge", "url": "", "published_date": "", "accessed_at": "",
+    "source_type": "synthetic_demo",
+    "text": "GridForge supplies power transformers to Prairie Grid Utility for substation upgrades. These transformers support grid modernization and improve voltage control.\n\nThis is a fictional example written for testing the interface. It does not describe a real transaction or real companies."
+  },
+  {
+    "id": "demo_switchgear", "title": "SYNTHETIC: switchgear selection example",
+    "company": "VoltWorks", "url": "", "published_date": "", "accessed_at": "",
+    "source_type": "synthetic_demo",
+    "text": "Prairie Grid Utility selected VoltWorks to supply medium voltage switchgear for its distribution substations. The equipment supports circuit protection and grid modernization.\n\nThis is a fictional example, not a real company announcement."
+  },
+  {
+    "id": "demo_copper", "title": "SYNTHETIC: upstream materials example",
+    "company": "CopperLeaf Metals", "url": "", "published_date": "", "accessed_at": "",
+    "source_type": "synthetic_demo",
+    "text": "CopperLeaf Metals delivers copper winding materials to GridForge for transformer manufacturing. Copper conductors are a component of power transformers.\n\nThis synthetic passage exists only to test upstream relationship direction."
+  },
+  {
+    "id": "demo_datacenter", "title": "SYNTHETIC: data center customer example",
+    "company": "VoltWorks", "url": "", "published_date": "", "accessed_at": "",
+    "source_type": "synthetic_demo",
+    "text": "VoltWorks provides uninterruptible power systems to Northstar Data Centers for computing facilities. Its power equipment supports data center backup and electrical distribution.\n\nThis is a fictional supplier and customer pair for software demonstration."
+  },
+  {
+    "id": "demo_negative", "title": "SYNTHETIC: negative evidence example",
+    "company": "GridForge", "url": "", "published_date": "", "accessed_at": "",
+    "source_type": "synthetic_demo",
+    "text": "GridForge does not supply power transformers to Northstar Data Centers. Their names appear together in this fictional comparison, which is not evidence of a supply agreement."
+  },
+  {
+    "id": "demo_potential", "title": "SYNTHETIC: potential connection example",
+    "company": "CopperLeaf Metals", "url": "", "published_date": "", "accessed_at": "",
+    "source_type": "synthetic_demo",
+    "text": "CopperLeaf Metals may supply copper components to VoltWorks in a proposed future arrangement. This is an unconfirmed possibility in synthetic text and must not be extracted as an established transaction."
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "pipeline_version": "1.0",
+  "annotation_mode": "llm_only",
+  "corpus_path": "materials/source_pack_2026-11-22/corpus.prepared.json",
+  "entities_path": "materials/source_pack_2026-11-22/entities.prepared.json",
+  "runs_dir": "pipeline/runs",
+  "run_id": "materials-pilot-001",
+  "chunking": {
+    "max_words": 180,
+    "overlap_words": 25
+  },
+  "retrieval": {
+    "methods": [
+      "bm25",
+      "tfidf"
+    ],
+    "top_k": 5,
+    "pooling": "union_for_development_pilot",
+    "seeds": [
+      {
+        "id": "dev01",
+        "query": "gas turbines LM6000VELOX",
+        "company": "GE Vernova"
+      },
+      {
+        "id": "dev02",
+        "query": "power transformers renewable energy park",
+        "company": "Hitachi Energy India Limited"
+      },
+      {
+        "id": "dev03",
+        "query": "UPS low voltage switchgear prefabricated skids",
+        "company": "Schneider Electric"
+      },
+      {
+        "id": "dev04",
+        "query": "data center cooling chillers supply capacity",
+        "company": "Schneider Electric"
+      }
+    ]
+  },
+  "extraction": {
+    "unit": "retrieved_passages",
+    "max_characters": 40000,
+    "temperature": 0
+  },
+  "verification": {
+    "blind_to_extractor_rationale": true,
+    "require_exact_evidence": true
+  },
+  "models": {
+    "extractor": {
+      "provider": null,
+      "model": null
+    },
+    "verifier": {
+      "provider": null,
+      "model": null
+    },
+    "relevance_judge": {
+      "provider": null,
+      "model": null
+    }
+  },
+  "execution": {
+    "network_enabled": false,
+    "max_model_calls": 100,
+    "max_retries": 2
+  },
+  "evaluation": {
+    "target_queries": 20,
+    "pool_top_documents_per_method": 10,
+    "random_documents_per_query": 2,
+    "shuffle_seed": 410,
+    "label_source": "llm_silver",
+    "primary_methods": [
+      "bm25",
+      "tfidf"
+    ],
+    "unjudged_policy": "exclude_query_from_primary_metric_if_top_k_unjudged"
+  }
+}

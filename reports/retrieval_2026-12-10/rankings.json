@@ -1,0 +1,702 @@
+{
+  "full": {
+    "dev01": {
+      "bm25": [
+        "gev_cityutilities_20250328",
+        "gev_whyalla_20241120",
+        "gev_tva_20240506",
+        "gev_taiba_qassim_20240624",
+        "gev_yangjiang_20230822",
+        "gev_crusoe_20250722",
+        "gev_kowepo_20240408",
+        "gev_lge_ku_20240411",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_greenvolt_gurbanesti_20251204"
+      ],
+      "tfidf": [
+        "gev_whyalla_20241120",
+        "gev_cityutilities_20250328",
+        "gev_tva_20240506",
+        "gev_taiba_qassim_20240624",
+        "gev_yangjiang_20230822",
+        "gev_crusoe_20250722",
+        "gev_kowepo_20240408",
+        "gev_lge_ku_20240411",
+        "gev_enertrag_20250917",
+        "gev_greenvolt_gurbanesti_20251204"
+      ]
+    },
+    "dev02": {
+      "bm25": [
+        "hitachi_ntpc_20221019",
+        "hitachi_powergrid_20250626"
+      ],
+      "tfidf": [
+        "hitachi_ntpc_20221019",
+        "hitachi_powergrid_20250626"
+      ]
+    },
+    "dev03": {
+      "bm25": [
+        "schneider_digitalrealty_20251119",
+        "schneider_compass_pod_20250909",
+        "schneider_eon_20250804",
+        "schneider_compass_20231109",
+        "schneider_switch_20251119"
+      ],
+      "tfidf": [
+        "schneider_digitalrealty_20251119",
+        "schneider_eon_20250804",
+        "schneider_compass_pod_20250909",
+        "schneider_compass_20231109",
+        "schneider_switch_20251119"
+      ]
+    },
+    "dev04": {
+      "bm25": [
+        "schneider_switch_20251119",
+        "schneider_compass_pod_20250909",
+        "schneider_digitalrealty_20251119",
+        "schneider_compass_20231109",
+        "schneider_prologium_20240515",
+        "schneider_eon_20250804"
+      ],
+      "tfidf": [
+        "schneider_switch_20251119",
+        "schneider_compass_pod_20250909",
+        "schneider_compass_20231109",
+        "schneider_digitalrealty_20251119",
+        "schneider_prologium_20240515",
+        "schneider_eon_20250804"
+      ]
+    },
+    "main01": {
+      "bm25": [
+        "gev_sunzia_20240109",
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_prokon_20250916",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_enertrag_20250917",
+        "gev_taiwan_power_20251119",
+        "gev_whyalla_20241120",
+        "gev_rwe_texas_20250318",
+        "gev_kalyon_20240528",
+        "gev_taiba_qassim_20240624"
+      ],
+      "tfidf": [
+        "gev_sunzia_20240109",
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_prokon_20250916",
+        "gev_enertrag_20250917",
+        "gev_taiba_qassim_20240624",
+        "gev_rwe_texas_20250318",
+        "gev_whyalla_20241120",
+        "gev_taiwan_power_20251119",
+        "gev_kalyon_20240528"
+      ]
+    },
+    "main02": {
+      "bm25": [
+        "gev_kowepo_20240408",
+        "gev_whyalla_20241120",
+        "gev_taiba_qassim_20240624",
+        "gev_yangjiang_20230822",
+        "gev_lge_ku_20240411",
+        "gev_sunzia_20240109",
+        "gev_taiwan_power_20251119",
+        "gev_crusoe_20250722",
+        "gev_cityutilities_20250328",
+        "gev_tva_20240506"
+      ],
+      "tfidf": [
+        "gev_kowepo_20240408",
+        "gev_whyalla_20241120",
+        "gev_taiba_qassim_20240624",
+        "gev_yangjiang_20230822",
+        "gev_lge_ku_20240411",
+        "gev_sunzia_20240109",
+        "gev_crusoe_20250722",
+        "gev_taiwan_power_20251119",
+        "gev_cityutilities_20250328",
+        "gev_tva_20240506"
+      ]
+    },
+    "main03": {
+      "bm25": [
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_rwe_texas_20250318",
+        "gev_enertrag_20250917",
+        "gev_prokon_20250916",
+        "gev_sunzia_20240109",
+        "gev_taiba_qassim_20240624",
+        "gev_taiwan_power_20251119",
+        "gev_whyalla_20241120",
+        "gev_yangjiang_20230822"
+      ],
+      "tfidf": [
+        "gev_greenvolt_ialomita_20251016",
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_rwe_texas_20250318",
+        "gev_enertrag_20250917",
+        "gev_prokon_20250916",
+        "gev_taiba_qassim_20240624",
+        "gev_sunzia_20240109",
+        "gev_taiwan_power_20251119",
+        "gev_whyalla_20241120",
+        "gev_yangjiang_20230822"
+      ]
+    },
+    "main04": {
+      "bm25": [
+        "gev_taiwan_power_20251119",
+        "gev_rwe_texas_20250318",
+        "gev_prokon_20250916",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_sunzia_20240109",
+        "gev_enertrag_20250917",
+        "gev_taiba_qassim_20240624",
+        "gev_kalyon_20240528",
+        "gev_whyalla_20241120"
+      ],
+      "tfidf": [
+        "gev_taiwan_power_20251119",
+        "gev_rwe_texas_20250318",
+        "gev_prokon_20250916",
+        "gev_sunzia_20240109",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_enertrag_20250917",
+        "gev_taiba_qassim_20240624",
+        "gev_whyalla_20241120",
+        "gev_kalyon_20240528"
+      ]
+    },
+    "main05": {
+      "bm25": [
+        "gev_enertrag_20250917",
+        "gev_prokon_20250916",
+        "gev_sunzia_20240109",
+        "gev_taiba_qassim_20240624",
+        "gev_kowepo_20240408",
+        "gev_crusoe_20250722",
+        "gev_rwe_texas_20250318",
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_tva_20240506",
+        "gev_whyalla_20241120"
+      ],
+      "tfidf": [
+        "gev_enertrag_20250917",
+        "gev_prokon_20250916",
+        "gev_sunzia_20240109",
+        "gev_taiba_qassim_20240624",
+        "gev_crusoe_20250722",
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_kowepo_20240408",
+        "gev_rwe_texas_20250318",
+        "gev_whyalla_20241120",
+        "gev_tva_20240506"
+      ]
+    },
+    "main06": {
+      "bm25": [
+        "gev_kalyon_20240528",
+        "gev_tva_20240506",
+        "gev_whyalla_20241120",
+        "gev_lge_ku_20240411",
+        "gev_yangjiang_20230822",
+        "gev_sunzia_20240109",
+        "gev_enertrag_20250917",
+        "gev_taiba_qassim_20240624",
+        "gev_prokon_20250916",
+        "gev_crusoe_20250722"
+      ],
+      "tfidf": [
+        "gev_kalyon_20240528",
+        "gev_tva_20240506",
+        "gev_whyalla_20241120",
+        "gev_sunzia_20240109",
+        "gev_yangjiang_20230822",
+        "gev_lge_ku_20240411",
+        "gev_enertrag_20250917",
+        "gev_taiba_qassim_20240624",
+        "gev_prokon_20250916",
+        "gev_greenvolt_ialomita_20251016"
+      ]
+    },
+    "main07": {
+      "bm25": [
+        "hitachi_tennet_hvdc_20230330",
+        "hitachi_tennet_transformers_20230926",
+        "hitachi_svenska_20240821",
+        "hitachi_acerez_20250501",
+        "hitachi_rwe_20240322"
+      ],
+      "tfidf": [
+        "hitachi_tennet_hvdc_20230330",
+        "hitachi_tennet_transformers_20230926",
+        "hitachi_svenska_20240821",
+        "hitachi_acerez_20250501",
+        "hitachi_rwe_20240322"
+      ]
+    },
+    "main08": {
+      "bm25": [
+        "hitachi_svenska_20240821",
+        "hitachi_tennet_transformers_20230926",
+        "hitachi_rwe_20240322",
+        "hitachi_ntpc_20221019",
+        "hitachi_powergrid_20250626",
+        "hitachi_ewz_20240517",
+        "hitachi_acerez_20250501",
+        "hitachi_tennet_hvdc_20230330"
+      ],
+      "tfidf": [
+        "hitachi_svenska_20240821",
+        "hitachi_tennet_transformers_20230926",
+        "hitachi_rwe_20240322",
+        "hitachi_ntpc_20221019",
+        "hitachi_powergrid_20250626",
+        "hitachi_ewz_20240517",
+        "hitachi_acerez_20250501",
+        "hitachi_tennet_hvdc_20230330"
+      ]
+    },
+    "main09": {
+      "bm25": [
+        "hitachi_rwe_20240322",
+        "hitachi_ntpc_20221019",
+        "hitachi_svenska_20240821",
+        "hitachi_tennet_transformers_20230926",
+        "hitachi_ewz_20240517",
+        "hitachi_powergrid_20250626",
+        "hitachi_acerez_20250501",
+        "hitachi_tennet_hvdc_20230330"
+      ],
+      "tfidf": [
+        "hitachi_rwe_20240322",
+        "hitachi_svenska_20240821",
+        "hitachi_ntpc_20221019",
+        "hitachi_tennet_transformers_20230926",
+        "hitachi_powergrid_20250626",
+        "hitachi_ewz_20240517",
+        "hitachi_acerez_20250501",
+        "hitachi_tennet_hvdc_20230330"
+      ]
+    },
+    "main10": {
+      "bm25": [
+        "hitachi_ewz_20240517",
+        "hitachi_powergrid_20250626",
+        "hitachi_svenska_20240821",
+        "hitachi_tennet_hvdc_20230330",
+        "hitachi_ntpc_20221019",
+        "hitachi_rwe_20240322"
+      ],
+      "tfidf": [
+        "hitachi_ewz_20240517",
+        "hitachi_powergrid_20250626",
+        "hitachi_svenska_20240821",
+        "hitachi_tennet_hvdc_20230330",
+        "hitachi_rwe_20240322",
+        "hitachi_ntpc_20221019"
+      ]
+    },
+    "main11": {
+      "bm25": [
+        "schneider_eon_20250804",
+        "schneider_digitalrealty_20251119",
+        "schneider_compass_20231109",
+        "schneider_switch_20251119"
+      ],
+      "tfidf": [
+        "schneider_eon_20250804",
+        "schneider_compass_20231109",
+        "schneider_digitalrealty_20251119",
+        "schneider_switch_20251119"
+      ]
+    },
+    "main12": {
+      "bm25": [
+        "schneider_compass_20231109",
+        "schneider_compass_pod_20250909",
+        "schneider_switch_20251119",
+        "schneider_digitalrealty_20251119",
+        "schneider_prologium_20240515",
+        "schneider_eon_20250804"
+      ],
+      "tfidf": [
+        "schneider_compass_20231109",
+        "schneider_compass_pod_20250909",
+        "schneider_switch_20251119",
+        "schneider_digitalrealty_20251119",
+        "schneider_prologium_20240515",
+        "schneider_eon_20250804"
+      ]
+    },
+    "probe01": {
+      "bm25": [
+        "schneider_prologium_20240515",
+        "schneider_eon_20250804",
+        "schneider_digitalrealty_20251119",
+        "schneider_compass_20231109",
+        "schneider_compass_pod_20250909"
+      ],
+      "tfidf": [
+        "schneider_prologium_20240515",
+        "schneider_eon_20250804",
+        "schneider_digitalrealty_20251119",
+        "schneider_compass_20231109",
+        "schneider_compass_pod_20250909"
+      ]
+    },
+    "probe02": {
+      "bm25": [
+        "schneider_compass_pod_20250909",
+        "schneider_compass_20231109",
+        "schneider_switch_20251119",
+        "schneider_digitalrealty_20251119",
+        "schneider_eon_20250804",
+        "schneider_prologium_20240515"
+      ],
+      "tfidf": [
+        "schneider_compass_pod_20250909",
+        "schneider_compass_20231109",
+        "schneider_switch_20251119",
+        "schneider_digitalrealty_20251119",
+        "schneider_eon_20250804",
+        "schneider_prologium_20240515"
+      ]
+    },
+    "probe03": {
+      "bm25": [
+        "gev_sunzia_20240109",
+        "gev_kalyon_20240528",
+        "gev_taiba_qassim_20240624",
+        "gev_taiwan_power_20251119",
+        "gev_lge_ku_20240411",
+        "gev_prokon_20250916",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_whyalla_20241120",
+        "gev_yangjiang_20230822",
+        "gev_rwe_texas_20250318"
+      ],
+      "tfidf": [
+        "gev_sunzia_20240109",
+        "gev_kalyon_20240528",
+        "gev_taiwan_power_20251119",
+        "gev_taiba_qassim_20240624",
+        "gev_lge_ku_20240411",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_prokon_20250916",
+        "gev_whyalla_20241120",
+        "gev_yangjiang_20230822",
+        "gev_rwe_texas_20250318"
+      ]
+    },
+    "probe04": {
+      "bm25": [
+        "hitachi_tennet_hvdc_20230330",
+        "hitachi_acerez_20250501",
+        "hitachi_tennet_transformers_20230926",
+        "hitachi_ntpc_20221019"
+      ],
+      "tfidf": [
+        "hitachi_acerez_20250501",
+        "hitachi_tennet_hvdc_20230330",
+        "hitachi_tennet_transformers_20230926",
+        "hitachi_ntpc_20221019"
+      ]
+    }
+  },
+  "heldout": {
+    "main01": {
+      "bm25": [
+        "gev_sunzia_20240109",
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_prokon_20250916",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_enertrag_20250917",
+        "gev_taiwan_power_20251119",
+        "gev_rwe_texas_20250318",
+        "gev_kalyon_20240528",
+        "gev_taiba_qassim_20240624",
+        "gev_yangjiang_20230822"
+      ],
+      "tfidf": [
+        "gev_sunzia_20240109",
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_prokon_20250916",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_enertrag_20250917",
+        "gev_taiba_qassim_20240624",
+        "gev_rwe_texas_20250318",
+        "gev_taiwan_power_20251119",
+        "gev_kalyon_20240528",
+        "gev_yangjiang_20230822"
+      ]
+    },
+    "main02": {
+      "bm25": [
+        "gev_kowepo_20240408",
+        "gev_taiba_qassim_20240624",
+        "gev_yangjiang_20230822",
+        "gev_lge_ku_20240411",
+        "gev_sunzia_20240109",
+        "gev_taiwan_power_20251119",
+        "gev_crusoe_20250722",
+        "gev_rwe_texas_20250318",
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_enertrag_20250917"
+      ],
+      "tfidf": [
+        "gev_kowepo_20240408",
+        "gev_taiba_qassim_20240624",
+        "gev_yangjiang_20230822",
+        "gev_lge_ku_20240411",
+        "gev_sunzia_20240109",
+        "gev_taiwan_power_20251119",
+        "gev_crusoe_20250722",
+        "gev_rwe_texas_20250318",
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_greenvolt_ialomita_20251016"
+      ]
+    },
+    "main03": {
+      "bm25": [
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_rwe_texas_20250318",
+        "gev_enertrag_20250917",
+        "gev_prokon_20250916",
+        "gev_sunzia_20240109",
+        "gev_taiba_qassim_20240624",
+        "gev_taiwan_power_20251119",
+        "gev_yangjiang_20230822",
+        "gev_kowepo_20240408"
+      ],
+      "tfidf": [
+        "gev_greenvolt_ialomita_20251016",
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_rwe_texas_20250318",
+        "gev_enertrag_20250917",
+        "gev_prokon_20250916",
+        "gev_taiba_qassim_20240624",
+        "gev_sunzia_20240109",
+        "gev_taiwan_power_20251119",
+        "gev_yangjiang_20230822",
+        "gev_kowepo_20240408"
+      ]
+    },
+    "main04": {
+      "bm25": [
+        "gev_taiwan_power_20251119",
+        "gev_rwe_texas_20250318",
+        "gev_prokon_20250916",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_sunzia_20240109",
+        "gev_enertrag_20250917",
+        "gev_taiba_qassim_20240624",
+        "gev_kalyon_20240528"
+      ],
+      "tfidf": [
+        "gev_taiwan_power_20251119",
+        "gev_prokon_20250916",
+        "gev_rwe_texas_20250318",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_sunzia_20240109",
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_enertrag_20250917",
+        "gev_taiba_qassim_20240624",
+        "gev_kalyon_20240528"
+      ]
+    },
+    "main05": {
+      "bm25": [
+        "gev_enertrag_20250917",
+        "gev_prokon_20250916",
+        "gev_sunzia_20240109",
+        "gev_taiba_qassim_20240624",
+        "gev_kowepo_20240408",
+        "gev_crusoe_20250722",
+        "gev_rwe_texas_20250318",
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_taiwan_power_20251119",
+        "gev_yangjiang_20230822"
+      ],
+      "tfidf": [
+        "gev_enertrag_20250917",
+        "gev_prokon_20250916",
+        "gev_sunzia_20240109",
+        "gev_taiba_qassim_20240624",
+        "gev_kowepo_20240408",
+        "gev_crusoe_20250722",
+        "gev_greenvolt_gurbanesti_20251204",
+        "gev_rwe_texas_20250318",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_taiwan_power_20251119"
+      ]
+    },
+    "main06": {
+      "bm25": [
+        "gev_kalyon_20240528",
+        "gev_lge_ku_20240411",
+        "gev_yangjiang_20230822",
+        "gev_sunzia_20240109",
+        "gev_enertrag_20250917",
+        "gev_taiba_qassim_20240624",
+        "gev_prokon_20250916",
+        "gev_crusoe_20250722",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_kowepo_20240408"
+      ],
+      "tfidf": [
+        "gev_kalyon_20240528",
+        "gev_sunzia_20240109",
+        "gev_lge_ku_20240411",
+        "gev_yangjiang_20230822",
+        "gev_enertrag_20250917",
+        "gev_taiba_qassim_20240624",
+        "gev_prokon_20250916",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_crusoe_20250722",
+        "gev_kowepo_20240408"
+      ]
+    },
+    "main07": {
+      "bm25": [
+        "hitachi_tennet_hvdc_20230330",
+        "hitachi_tennet_transformers_20230926",
+        "hitachi_svenska_20240821",
+        "hitachi_acerez_20250501",
+        "hitachi_rwe_20240322"
+      ],
+      "tfidf": [
+        "hitachi_tennet_hvdc_20230330",
+        "hitachi_tennet_transformers_20230926",
+        "hitachi_svenska_20240821",
+        "hitachi_acerez_20250501",
+        "hitachi_rwe_20240322"
+      ]
+    },
+    "main08": {
+      "bm25": [
+        "hitachi_svenska_20240821",
+        "hitachi_tennet_transformers_20230926",
+        "hitachi_rwe_20240322",
+        "hitachi_ewz_20240517",
+        "hitachi_acerez_20250501",
+        "hitachi_tennet_hvdc_20230330"
+      ],
+      "tfidf": [
+        "hitachi_svenska_20240821",
+        "hitachi_tennet_transformers_20230926",
+        "hitachi_rwe_20240322",
+        "hitachi_ewz_20240517",
+        "hitachi_acerez_20250501",
+        "hitachi_tennet_hvdc_20230330"
+      ]
+    },
+    "main09": {
+      "bm25": [
+        "hitachi_rwe_20240322",
+        "hitachi_svenska_20240821",
+        "hitachi_tennet_transformers_20230926",
+        "hitachi_ewz_20240517",
+        "hitachi_acerez_20250501",
+        "hitachi_tennet_hvdc_20230330"
+      ],
+      "tfidf": [
+        "hitachi_rwe_20240322",
+        "hitachi_svenska_20240821",
+        "hitachi_tennet_transformers_20230926",
+        "hitachi_ewz_20240517",
+        "hitachi_acerez_20250501",
+        "hitachi_tennet_hvdc_20230330"
+      ]
+    },
+    "main10": {
+      "bm25": [
+        "hitachi_ewz_20240517",
+        "hitachi_svenska_20240821",
+        "hitachi_tennet_hvdc_20230330",
+        "hitachi_rwe_20240322"
+      ],
+      "tfidf": [
+        "hitachi_ewz_20240517",
+        "hitachi_svenska_20240821",
+        "hitachi_tennet_hvdc_20230330",
+        "hitachi_rwe_20240322"
+      ]
+    },
+    "main11": {
+      "bm25": [],
+      "tfidf": []
+    },
+    "main12": {
+      "bm25": [
+        "schneider_prologium_20240515"
+      ],
+      "tfidf": [
+        "schneider_prologium_20240515"
+      ]
+    },
+    "probe01": {
+      "bm25": [
+        "schneider_prologium_20240515"
+      ],
+      "tfidf": [
+        "schneider_prologium_20240515"
+      ]
+    },
+    "probe02": {
+      "bm25": [
+        "schneider_prologium_20240515"
+      ],
+      "tfidf": [
+        "schneider_prologium_20240515"
+      ]
+    },
+    "probe03": {
+      "bm25": [
+        "gev_sunzia_20240109",
+        "gev_kalyon_20240528",
+        "gev_taiwan_power_20251119",
+        "gev_prokon_20250916",
+        "gev_taiba_qassim_20240624",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_lge_ku_20240411",
+        "gev_yangjiang_20230822",
+        "gev_rwe_texas_20250318",
+        "gev_crusoe_20250722"
+      ],
+      "tfidf": [
+        "gev_sunzia_20240109",
+        "gev_taiwan_power_20251119",
+        "gev_kalyon_20240528",
+        "gev_greenvolt_ialomita_20251016",
+        "gev_taiba_qassim_20240624",
+        "gev_prokon_20250916",
+        "gev_lge_ku_20240411",
+        "gev_yangjiang_20230822",
+        "gev_rwe_texas_20250318",
+        "gev_crusoe_20250722"
+      ]
+    },
+    "probe04": {
+      "bm25": [
+        "hitachi_tennet_hvdc_20230330",
+        "hitachi_acerez_20250501",
+        "hitachi_tennet_transformers_20230926"
+      ],
+      "tfidf": [
+        "hitachi_acerez_20250501",
+        "hitachi_tennet_hvdc_20230330",
+        "hitachi_tennet_transformers_20230926"
+      ]
+    }
+  }
+}

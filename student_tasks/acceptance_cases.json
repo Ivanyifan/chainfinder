@@ -1,0 +1,19 @@
+{
+  "fixture_kind": "synthetic_software_examples_not_real_company_data_or_model_results",
+  "metric_policy": "Unknown within actual returned top-k makes that metric ineligible; P@5 denominator remains 5.",
+  "metric_examples": [
+    {"name":"ordinary_ranking","document_ids":["a","b","c","d","e","f","g","h","i","j"],"judgments":{"a":1,"b":0,"c":1,"d":0,"e":1,"f":0,"g":0,"h":0,"i":0,"j":0},"expected":{"p_at_5":0.6,"mrr_at_10":1.0}},
+    {"name":"first_relevant_at_three","document_ids":["a","b","c","d","e"],"judgments":{"a":0,"b":0,"c":1,"d":0,"e":0},"expected":{"p_at_5":0.2,"mrr_at_10":0.3333333333333333}},
+    {"name":"unknown_in_top_five","document_ids":["a","b","c","d","e"],"judgments":{"a":1,"b":0,"c":null,"d":0,"e":0},"expected":{"p_at_5":null,"mrr_at_10":null}},
+    {"name":"unknown_at_eight_only","document_ids":["a","b","c","d","e","f","g","h","i","j"],"judgments":{"a":0,"b":1,"c":0,"d":0,"e":0,"f":0,"g":0,"h":null,"i":0,"j":0},"expected":{"p_at_5":0.2,"mrr_at_10":null}},
+    {"name":"short_ranking","document_ids":["a","b"],"judgments":{"a":1,"b":0},"expected":{"p_at_5":0.2,"mrr_at_10":1.0}}
+  ],
+  "evidence_examples": {
+    "document_text":"GridForge received an order from Prairie Grid Utility to supply transformers. Delivery is planned for 2028.",
+    "valid_exact_quote":"GridForge received an order from Prairie Grid Utility to supply transformers.",
+    "invalid_paraphrase":"GridForge sold transformers to Prairie Grid Utility.",
+    "event_rule":"The source supports an announced order, not completed delivery.",
+    "direction_rule":"GridForge is supplier; Prairie Grid Utility is customer. These fictional names are not production entities."
+  },
+  "runner_acceptance":["An identical cached task makes no second API call.","Changing the verifier candidate changes the cache key.","A timeout stays an error and is not converted to empty relations.","Importer response outer keys are exactly job_id, model_id, output.","No credentials appear in saved config, logs, or response sidecars."]
+}

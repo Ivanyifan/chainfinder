@@ -1,0 +1,4 @@
+# Preserve exact bytes for hashed run artifacts and source snapshots.
+pipeline/runs/** -text
+materials/source_pack_2026-11-22/** -text
+reports/retrieval_2026-12-10/** -text

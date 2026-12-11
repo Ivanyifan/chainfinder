@@ -1,0 +1,110 @@
+{
+  "I01": [
+    "main09",
+    "hitachi_rwe_20240322"
+  ],
+  "I02": [
+    "main06",
+    "gev_kalyon_20240528"
+  ],
+  "I03": [
+    "dev01",
+    "gev_cityutilities_20250328"
+  ],
+  "I04": [
+    "main09",
+    "hitachi_tennet_transformers_20230926"
+  ],
+  "I05": [
+    "main11",
+    "schneider_eon_20250804"
+  ],
+  "I06": [
+    "main08",
+    "hitachi_svenska_20240821"
+  ],
+  "I07": [
+    "probe01",
+    "schneider_prologium_20240515"
+  ],
+  "I08": [
+    "main07",
+    "hitachi_tennet_hvdc_20230330"
+  ],
+  "I09": [
+    "dev03",
+    "schneider_digitalrealty_20251119"
+  ],
+  "I10": [
+    "main03",
+    "gev_greenvolt_gurbanesti_20251204"
+  ],
+  "I11": [
+    "main03",
+    "gev_greenvolt_ialomita_20251016"
+  ],
+  "I12": [
+    "dev04",
+    "schneider_switch_20251119"
+  ],
+  "I13": [
+    "dev01",
+    "gev_whyalla_20241120"
+  ],
+  "I14": [
+    "main12",
+    "schneider_compass_20231109"
+  ],
+  "I15": [
+    "main05",
+    "gev_prokon_20250916"
+  ],
+  "I16": [
+    "dev02",
+    "hitachi_ntpc_20221019"
+  ],
+  "I17": [
+    "probe03",
+    "gev_crusoe_20250722"
+  ],
+  "I18": [
+    "main12",
+    "schneider_switch_20251119"
+  ],
+  "I19": [
+    "main05",
+    "gev_enertrag_20250917"
+  ],
+  "I20": [
+    "main07",
+    "hitachi_tennet_transformers_20230926"
+  ],
+  "I21": [
+    "main02",
+    "gev_kowepo_20240408"
+  ],
+  "I22": [
+    "main12",
+    "schneider_compass_pod_20250909"
+  ],
+  "I23": [
+    "main10",
+    "hitachi_ewz_20240517"
+  ],
+  "I24": [
+    "probe03",
+    "gev_whyalla_20241120"
+  ],
+  "I25": [
+    "main04",
+    "gev_taiwan_power_20251119"
+  ],
+  "I26": [
+    "dev01",
+    "gev_tva_20240506"
+  ],
+  "I27": [
+    "main01",
+    "gev_sunzia_20240109"
+  ]
+}
